@@ -1,0 +1,1233 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>علیرضا سخاوی | طراحی سایت و نرم‌افزار اختصاصی</title>
+<meta name="description" content="طراحی و ساخت وب‌سایت، فروشگاه اینترنتی، ERP، اتوماسیون اداری، اپلیکیشن و نرم‌افزار اختصاصی با تحویل سریع و پشتیبانی. یزد، حضوری و دورکاری.">
+<meta name="theme-color" content="#F6F2EA">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="علیرضا سخاوی | طراحی سایت و نرم‌افزار اختصاصی">
+<meta property="og:description" content="نمونه‌کارها و دموهای تعاملی: ERP، پنل فروش، سامانه تیکت، وب‌سایت، فروشگاه، ربات و اپلیکیشن.">
+<meta property="og:locale" content="fa_IR"><meta property="og:locale:alternate" content="en_US">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='1' y='1' width='38' height='38' rx='11' fill='%2316171B'/%3E%3Cpath d='M12 29V17l8-6 8 6v12' fill='none' stroke='%23E9A06F' stroke-width='2.4'/%3E%3Cpath d='M17 29v-7h6v7' fill='none' stroke='%23fff' stroke-width='2.4'/%3E%3C/svg%3E">
+<style>
+:root{
+  --paper:#F6F2EA;--paper2:#EEE7DA;--card:#FFFDF9;--ink:#16171B;--ink2:#2B2C33;
+  --muted:#6E6A62;--line:#E3DACB;--accent:#B5522A;--accent-d:#8E3D1C;--accent-l:#F3E1D6;
+  --teal:#1E4D5C;--teal-l:#DCE8EA;--ok:#2F7D4F;--warn:#C98A10;
+  --r:22px;--r-s:12px;--shadow:0 1px 2px rgba(30,20,10,.04),0 10px 30px -12px rgba(60,40,20,.14);
+  --font:"Vazirmatn",Tahoma,"Segoe UI",sans-serif;--mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{font-family:var(--font);background:var(--paper);color:var(--ink);line-height:1.85;font-size:16px;-webkit-font-smoothing:antialiased;
+  background-image:linear-gradient(rgba(120,100,70,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(120,100,70,.055) 1px,transparent 1px);background-size:56px 56px}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+img,svg{display:block}
+.wrap{width:min(1200px,calc(100% - 40px));margin-inline:auto}
+.mono{font-family:var(--mono);direction:ltr;unicode-bidi:isolate}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* progress */
+#progress{position:fixed;top:0;inset-inline-start:0;height:3px;background:var(--accent);width:0;z-index:60;transition:width .1s}
+
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:rgba(246,242,234,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .2s}
+header.top.scrolled{border-color:var(--line)}
+.nav{display:flex;align-items:center;gap:28px;height:78px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:17px;letter-spacing:-.01em;white-space:nowrap}
+.brand small{display:block;font-weight:500;font-size:11.5px;color:var(--muted);letter-spacing:0;line-height:1.3}
+.brand .t{line-height:1.25}
+.logo{width:38px;height:38px;flex:none}
+.links{display:flex;gap:4px;margin-inline-start:auto}
+.links a{padding:8px 13px;border-radius:999px;font-size:14.5px;color:var(--ink2);transition:background .2s,color .2s}
+.links a:hover,.links a.on{background:var(--paper2);color:var(--ink)}
+.lang{display:flex;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang button{padding:3px 12px;border-radius:999px;font-size:12.5px;font-weight:700;color:var(--muted)}
+.lang button.on{background:var(--ink);color:#fff}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 22px;border-radius:999px;font-weight:700;font-size:14.5px;transition:transform .15s,background .2s,box-shadow .2s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:var(--accent)}
+.btn-line{border:1.5px solid var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:#fff}
+.btn-acc{background:var(--accent);color:#fff;box-shadow:0 8px 20px -8px rgba(181,82,42,.6)}
+.btn-acc:hover{background:var(--accent-d)}
+.pbar{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--ink);color:#fff;font-weight:800;font-size:14.5px;padding:9px 16px;text-align:center;line-height:1.6}
+.pbar b{background:var(--accent);color:#fff;padding:3px 14px;border-radius:999px;font-size:13.5px;white-space:nowrap;box-shadow:0 0 0 3px rgba(181,82,42,.3)}
+.pbar:hover b{background:var(--accent-d)}
+.btn-price{background:var(--ink);color:#fff;font-size:16.5px;font-weight:800;padding:14px 28px;box-shadow:0 10px 24px -10px rgba(22,23,27,.7)}
+.btn-price:hover{background:var(--accent)}
+.btn-price svg{flex:none}
+.links a.lp{background:var(--accent);color:#fff;font-weight:800}
+.links a.lp:hover{background:var(--accent-d);color:#fff}
+@media (max-width:560px){.pbar{font-size:13px;gap:8px;padding:8px 12px}.btn-price{width:100%;justify-content:center}}
+.burger{display:none;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--card);align-items:center;justify-content:center}
+.burger span{width:16px;height:2px;background:var(--ink);position:relative;display:block}
+.burger span::before,.burger span::after{content:"";position:absolute;inset-inline-start:0;width:16px;height:2px;background:var(--ink)}
+.burger span::before{top:-5px}.burger span::after{top:5px}
+
+/* hero */
+.hero{padding:70px 0 40px;display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13.5px;font-weight:600;color:var(--accent-d);background:var(--accent-l);padding:6px 14px;border-radius:999px}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(181,82,42,.18);animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 7px rgba(181,82,42,0)}}
+h1{font-size:clamp(34px,4.6vw,58px);line-height:1.32;font-weight:850;letter-spacing:-.02em;margin:22px 0 20px}
+html[lang=en] h1{line-height:1.12;letter-spacing:-.035em}
+h1 em{font-style:normal;color:var(--accent);position:relative;white-space:nowrap}
+h1 em::after{content:"";position:absolute;inset-inline:0;bottom:.06em;height:.16em;background:var(--accent-l);z-index:-1;border-radius:4px}
+.lead{font-size:18px;color:var(--ink2);max-width:560px}
+.cta{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.stats{display:flex;gap:34px;margin-top:42px;padding-top:26px;border-top:1px solid var(--line);flex-wrap:wrap}
+.stats b{display:block;font-size:28px;font-weight:850;line-height:1.2}
+.stats span{font-size:13.5px;color:var(--muted)}
+
+/* agent terminal */
+.agent{background:#15161B;color:#D7D9E0;border-radius:var(--r);box-shadow:0 30px 60px -25px rgba(20,15,10,.5);overflow:hidden;position:relative}
+.agent-h{display:flex;align-items:center;gap:7px;padding:13px 16px;background:#1D1F26;border-bottom:1px solid #272a33}
+.agent-h i{width:11px;height:11px;border-radius:50%;background:#FF5F57}.agent-h i:nth-child(2){background:#FEBC2E}.agent-h i:nth-child(3){background:#28C840}
+.agent-h b{margin-inline-start:auto;font-size:12px;font-weight:500;color:#8B90A0}
+.agent-b{padding:20px 20px 16px;min-height:330px;font-size:13.5px;line-height:2}
+.agent .req{background:#22252E;border-radius:12px;padding:12px 14px;margin-bottom:14px;color:#fff}
+.agent .req small{display:block;color:#8B90A0;font-size:11.5px}
+.agent .ln{display:flex;gap:10px;align-items:center;opacity:0;transform:translateY(4px);transition:.35s}
+.agent .ln.show{opacity:1;transform:none}
+.agent .ln .ic{width:18px;height:18px;border-radius:50%;display:grid;place-items:center;font-size:11px;flex:none;background:#2a2d36;color:#8B90A0}
+.agent .ln.done .ic{background:#1F4D35;color:#5BE08F}
+.agent .ln.run .ic{border:2px solid #E9A06F;border-top-color:transparent;background:none;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.agent .ln .tm{margin-inline-start:auto;color:#6A6F7E;font-size:11.5px}
+.agent .bar{height:6px;background:#262932;border-radius:9px;margin-top:16px;overflow:hidden}
+.agent .bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#E9A06F,#B5522A);border-radius:9px;transition:width .5s}
+.agent .fin{margin-top:12px;font-size:13px;color:#5BE08F;opacity:0;transition:.4s}
+.agent .fin.show{opacity:1}
+.agent-note{font-size:12px;color:var(--muted);margin-top:10px;text-align:center}
+.tech{display:flex;gap:10px 24px;flex-wrap:wrap;padding:22px 0 10px;color:var(--muted);font-size:13.5px;align-items:center}
+.tech b{color:var(--ink2);font-weight:600}
+
+/* sections */
+section.sec{padding:96px 0 40px}
+.sec-h{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:40px;flex-wrap:wrap}
+.kicker{font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em;margin-bottom:8px;display:flex;align-items:center;gap:10px}
+.kicker::before{content:"";width:26px;height:1.5px;background:var(--accent)}
+h2{font-size:clamp(28px,3.4vw,42px);line-height:1.35;font-weight:850;letter-spacing:-.015em}
+html[lang=en] h2{line-height:1.15;letter-spacing:-.03em}
+.sec-h p{max-width:470px;color:var(--muted);font-size:15.5px}
+
+/* filters */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.filters button{padding:8px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:14px;font-weight:600;color:var(--ink2);transition:.2s}
+.filters button .c{font-size:12px;color:var(--muted);margin-inline-start:6px}
+.filters button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.filters button.on .c{color:#bbb}
+.note{display:flex;gap:12px;align-items:flex-start;background:var(--teal-l);color:var(--teal);border-radius:14px;padding:12px 16px;font-size:14px;margin-bottom:28px}
+.note svg{flex:none;margin-top:4px}
+
+/* work grid */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+.card{background:var(--card);border-radius:var(--r);border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 2px 4px rgba(30,20,10,.04),0 26px 50px -20px rgba(60,40,20,.28)}
+.card.hide{display:none}
+.card.cta{background:var(--ink);color:#fff;border-color:var(--ink);justify-content:center;padding:40px;min-height:300px;position:relative;overflow:hidden}
+.card.cta::before{content:"";position:absolute;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(181,82,42,.45),transparent 70%);inset-inline-end:-100px;top:-120px}
+.card.cta h3{font-size:26px;font-weight:850;line-height:1.5;margin:10px 0;position:relative}
+.card.cta p{color:#b9bcc6;position:relative;margin-bottom:22px}
+.card.cta .btn{align-self:flex-start;position:relative}
+.pv{position:relative;height:300px;overflow:hidden;cursor:pointer;background:var(--pv-bg,#EFE8DC);padding:26px 26px 0}
+.pv::after{content:"";position:absolute;inset:auto 0 0 0;height:60px;background:linear-gradient(transparent,var(--pv-bg,#EFE8DC));pointer-events:none;opacity:.0}
+.pv .orb{position:absolute;width:260px;height:260px;border-radius:50%;background:var(--pv-orb,rgba(255,255,255,.35));inset-inline-end:-70px;top:-60px}
+.pv .frame{position:relative;background:#fff;border-radius:14px 14px 0 0;height:100%;overflow:hidden;box-shadow:0 20px 40px -20px rgba(0,0,0,.35)}
+.pv .fbar{height:26px;display:flex;align-items:center;justify-content:center;gap:6px;background:rgba(0,0,0,.05);font-size:10px;color:#7a7a7a;position:relative;z-index:2}
+.pv .fbar::before{content:"";position:absolute;inset-inline-start:12px;width:28px;height:7px;background:radial-gradient(circle,#ff5f57 3px,transparent 3.5px) 0 0/10px 7px repeat-x}
+.pv .stage{position:absolute;top:26px;inset-inline-start:0;width:760px;transform-origin:top left;pointer-events:none}
+html[dir=rtl] .pv .stage{transform-origin:top right}
+.pv .hint{position:absolute;inset:0;display:grid;place-items:center;background:rgba(22,23,27,.0);transition:background .3s;z-index:3}
+.pv .hint span{opacity:0;transform:translateY(8px);transition:.3s;background:#fff;color:var(--ink);font-weight:700;font-size:14px;padding:10px 18px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.pv:hover .hint{background:rgba(22,23,27,.18)}
+.pv:hover .hint span{opacity:1;transform:none}
+.cb{padding:26px 30px 30px;display:flex;flex-direction:column;flex:1}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.tag{font-size:12.5px;font-weight:700;padding:4px 12px;border-radius:999px;background:var(--accent-l);color:var(--accent-d)}
+.tag.sim{background:var(--teal-l);color:var(--teal)}
+.tag.live{background:#E3F0E6;color:var(--ok)}
+.cb h3{font-size:22px;font-weight:800;line-height:1.5;margin-bottom:8px}
+.cb p{color:var(--muted);font-size:15px;flex:1}
+.stack{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0 22px}
+.stack span{font-family:var(--mono);font-size:12px;padding:5px 11px;border-radius:999px;border:1px solid var(--line);color:var(--ink2);direction:ltr}
+.cb .act{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.cb .role{font-size:12.5px;color:var(--muted)}
+
+/* about */
+.about{display:grid;grid-template-columns:.95fr 1.05fr;gap:60px;align-items:start}
+.about .txt p{color:var(--ink2);font-size:16.5px;margin-bottom:14px}
+.pillars{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.pill{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.pill .n{width:40px;height:40px;border-radius:12px;background:var(--accent-l);color:var(--accent-d);display:grid;place-items:center;margin-bottom:14px}
+.pill h4{font-size:16.5px;font-weight:800;margin-bottom:6px}
+.pill p{font-size:14px;color:var(--muted);line-height:1.8}
+.compare{margin-top:28px;background:var(--ink);color:#fff;border-radius:18px;padding:24px 26px}
+.compare h4{font-size:15px;margin-bottom:14px;color:#E9A06F}
+.cmp-row{display:grid;grid-template-columns:120px 1fr;gap:12px;align-items:center;margin-bottom:12px;font-size:13.5px}
+.cmp-row .b{height:10px;border-radius:9px;background:#33353d;position:relative;overflow:hidden}
+.cmp-row .b i{position:absolute;inset-block:0;inset-inline-start:0;border-radius:9px;background:#6E7280}
+.cmp-row.ai .b i{background:linear-gradient(90deg,#E9A06F,#B5522A)}
+.compare small{color:#9a9da8;font-size:12px}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.s{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;transition:.25s}
+.s:hover{border-color:var(--accent);transform:translateY(-3px)}
+.s .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.s .ic{width:44px;height:44px;border-radius:13px;background:var(--paper2);display:grid;place-items:center;color:var(--accent-d)}
+.s .num{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.s h4{font-size:17px;font-weight:800;margin-bottom:6px;line-height:1.6}
+.s p{font-size:14px;color:var(--muted);flex:1;line-height:1.8}
+.s .rel{margin-top:14px;font-size:12.5px;font-weight:700;color:var(--teal);display:inline-flex;gap:6px;align-items:center;align-self:flex-start;padding:5px 12px;border-radius:999px;background:var(--teal-l)}
+.s .rel:hover{background:var(--teal);color:#fff}
+.s.wide{grid-column:span 3;flex-direction:row;align-items:center;gap:24px;background:var(--ink);color:#fff;border-color:var(--ink)}
+.s.wide p{color:#b9bcc6;font-size:15px}
+.s.wide h4{font-size:20px}
+.s.wide .ic{background:#2b2d35;color:#E9A06F;flex:none}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--card)}
+.step{padding:28px;border-inline-end:1px solid var(--line);border-bottom:1px solid var(--line);position:relative}
+.step:nth-child(3n){border-inline-end:0}
+.step:nth-child(n+4){border-bottom:0}
+.step .n{font-family:var(--mono);font-size:13px;font-weight:700;color:var(--accent)}
+.step h4{font-size:18px;font-weight:800;margin:8px 0 6px}
+.step p{font-size:14.5px;color:var(--muted)}
+.step .ai{display:inline-flex;margin-top:12px;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--paper2);color:var(--ink2)}
+
+/* faq */
+.faq{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;align-items:start}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:4px 22px}
+summary{cursor:pointer;list-style:none;font-weight:700;padding:16px 0;display:flex;justify-content:space-between;gap:16px;align-items:center;font-size:15.5px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;font-weight:400;color:var(--accent);transition:transform .2s;flex:none}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 18px;color:var(--muted);font-size:14.5px}
+
+/* contact */
+.contact{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;background:var(--ink);color:#fff;border-radius:28px;padding:54px;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(181,82,42,.35),transparent 70%);inset-inline-start:-120px;bottom:-160px}
+.contact h2{color:#fff}
+.contact .kicker{color:#E9A06F}.contact .kicker::before{background:#E9A06F}
+.contact .side p{color:#b9bcc6;margin:14px 0 26px}
+.ch{display:flex;flex-direction:column;gap:12px;position:relative}
+.ch a{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px;background:#1F2128;border:1px solid #2c2f38;transition:.2s}
+.ch a:hover{border-color:#E9A06F}
+.ch a .i{width:38px;height:38px;border-radius:11px;background:#2b2d35;display:grid;place-items:center;color:#E9A06F;flex:none}
+.ch a small{display:block;color:#8B90A0;font-size:12px;line-height:1.4}
+.ch a b{font-weight:700;font-size:15px}
+.contact .trust{position:relative;margin:18px 0 0;font-size:12.5px;line-height:2;color:#8B90A0}
+form.cf{display:grid;grid-template-columns:1fr 1fr;gap:14px;position:relative}
+.f{display:flex;flex-direction:column;gap:6px}
+.f.full{grid-column:1/-1}
+.f label{font-size:13px;color:#b9bcc6}
+.f input,.f select,.f textarea{background:#1F2128;border:1px solid #2f323b;border-radius:12px;padding:12px 14px;color:#fff;outline:none;transition:border-color .2s;width:100%}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:#E9A06F}
+.f textarea{min-height:120px;resize:vertical}
+.cf .row{grid-column:1/-1;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.cf small{color:#8B90A0;font-size:12.5px}
+.cf .err{color:#ff9b8a;font-size:13px;display:none}
+.cf .err.show{display:block}
+.fout{background:#1F2128;border:1px solid #E9A06F;border-radius:14px;padding:16px;gap:8px!important}
+.fout .muted{color:#b9bcc6;font-size:13.5px}
+.fout pre{white-space:pre-wrap;font-family:var(--font);font-size:13.5px;background:#15161B;border-radius:10px;padding:12px;color:#e6e7ea;max-height:220px;overflow:auto}
+.fout[hidden]{display:none}
+
+footer{padding:56px 0 40px;margin-top:80px;border-top:1px solid var(--line)}
+.foot{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-start}
+.foot p{color:var(--muted);font-size:14px;max-width:380px;margin-top:10px}
+.foot nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--ink2)}
+.copy{margin-top:30px;font-size:13px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+
+/* modal */
+dialog.modal{border:0;padding:0;width:min(1080px,calc(100% - 24px));max-height:calc(100vh - 32px);border-radius:22px;background:var(--card);color:var(--ink);box-shadow:0 40px 100px rgba(0,0,0,.4);margin:auto}
+dialog.modal:focus{outline:none}
+dialog.modal::backdrop{background:rgba(18,18,22,.6);backdrop-filter:blur(4px)}
+.mh{display:flex;align-items:center;gap:14px;padding:14px 18px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--card);z-index:5}
+.mh h3{font-size:17px;font-weight:800;line-height:1.4}
+.mh .u{font-size:12px;color:var(--muted);background:var(--paper);padding:4px 12px;border-radius:999px}
+.mh .x{margin-inline-start:auto;width:36px;height:36px;border-radius:50%;background:var(--paper);display:grid;place-items:center;font-size:20px;flex:none}
+.mh .x:hover{background:var(--paper2)}
+.mb{padding:18px;overflow:auto;max-height:calc(100vh - 32px - 66px)}
+.mf{font-size:12.5px;color:var(--muted);padding:0 4px 4px;margin-top:12px}
+
+/* toast */
+.toast{position:fixed;bottom:24px;inset-inline-start:50%;transform:translate(-50%,30px);background:var(--ink);color:#fff;padding:12px 20px;border-radius:12px;font-size:14px;opacity:0;transition:.3s;z-index:100;pointer-events:none}
+html[dir=rtl] .toast{transform:translate(50%,30px)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+html[dir=rtl] .toast.show{transform:translate(50%,0)}
+
+@media (max-width:1020px){
+  .links{display:none}
+  .burger{display:flex;margin-inline-start:auto}
+  .links.open{display:flex;position:absolute;top:78px;inset-inline:16px;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:10px;box-shadow:var(--shadow)}
+  .hero{grid-template-columns:1fr;gap:40px;padding-top:40px}
+  .about,.contact{grid-template-columns:1fr}
+  .svc{grid-template-columns:1fr 1fr}.s.wide{grid-column:span 2}
+  .steps{grid-template-columns:1fr 1fr}
+  .step{border-inline-end:1px solid var(--line)!important;border-bottom:1px solid var(--line)!important}
+  .step:nth-child(2n){border-inline-end:0!important}
+}
+@media (max-width:720px){
+  body{font-size:15px}
+  .nav{gap:12px;height:68px}
+  .nav .btn-dark.start{display:none}
+  .brand small{display:none}
+  .links.open{top:68px}
+  .grid,.faq,.pillars{grid-template-columns:1fr}
+  .svc{grid-template-columns:1fr}.s.wide{grid-column:auto;flex-direction:column;align-items:flex-start}
+  .steps{grid-template-columns:1fr}
+  .step{border-inline-end:0!important}
+  .pv{height:240px;padding:18px 18px 0}
+  .cb{padding:22px}
+  .contact{padding:30px 22px;border-radius:22px}
+  form.cf{grid-template-columns:1fr}
+  section.sec{padding:70px 0 20px}
+  .stats{gap:22px}
+  .mb{padding:10px}
+}
+@media (max-width:720px){
+  dialog.modal{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;margin:0;border-radius:0;inset:0}
+  .mh{padding:10px 12px;gap:10px}
+  .mh .u{display:none}
+  .mh h3{font-size:15.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:1}
+  .mh .x{width:40px;height:40px}
+  .mb{max-height:calc(100dvh - 61px);height:calc(100dvh - 61px);padding:10px 10px 24px;-webkit-overflow-scrolling:touch}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}}
+/* ===== shared demo kit ===== */
+.dm{--c:#B5522A;--cl:#F6E6DC;--bg:#F7F7F9;--tx:#1B1C21;--mu:#7A7D88;--ln:#E7E8EE;
+  font-family:var(--font);font-size:13.5px;line-height:1.8;color:var(--tx);background:var(--bg);min-height:470px;border-radius:12px;overflow:hidden;text-align:start;position:relative}
+.pv .dm{border-radius:0;min-height:600px}
+.dm *{box-sizing:border-box}
+.dm h5{font-size:15px;font-weight:800;margin:0 0 10px;line-height:1.5}
+.dm h6{font-size:13px;font-weight:700;margin:0 0 6px;color:var(--mu)}
+.dm .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.dm .sp{flex:1}
+.dm .top{display:flex;align-items:center;gap:12px;padding:12px 18px;background:#fff;border-bottom:1px solid var(--ln)}
+.dm .top .lg{width:28px;height:28px;border-radius:8px;background:var(--c);color:#fff;display:grid;place-items:center;font-weight:800;font-size:13px;flex:none}
+.dm .top b{font-size:14.5px}
+.dm .top .mu{font-size:12px}
+.dm .mu{color:var(--mu)}
+.dm .body{padding:18px}
+.dm .lay{display:grid;grid-template-columns:190px 1fr;min-height:470px}
+.dm .side{background:var(--sd,#1B1E27);color:#C9CCD6;padding:14px 10px;display:flex;flex-direction:column;gap:3px}
+.dm .side .hd{display:flex;gap:9px;align-items:center;padding:4px 8px 14px;color:#fff;font-weight:800}
+.dm .side button{display:flex;gap:9px;align-items:center;padding:8px 10px;border-radius:9px;text-align:start;font-size:13px;color:inherit;width:100%}
+.dm .side button:hover{background:rgba(255,255,255,.06)}
+.dm .side button.on{background:var(--c);color:#fff}
+.dm .side .ft{margin-top:auto;font-size:11.5px;padding:8px;color:#8A8EA0}
+.dm .main{padding:18px;min-width:0}
+.dm .dc{background:#fff;border:1px solid var(--ln);border-radius:12px;padding:14px}
+.dm .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:12px}
+.dm .kpi{background:#fff;border:1px solid var(--ln);border-radius:12px;padding:12px}
+.dm .kpi small{display:block;color:var(--mu);font-size:11.5px}
+.dm .kpi b{font-size:19px;font-weight:800;display:block;line-height:1.5}
+.dm .kpi em{font-style:normal;font-size:11.5px;color:#1F8A4C}
+.dm .kpi em.dn{color:#C0392B}
+.dm .g2{display:grid;grid-template-columns:1.3fr 1fr;gap:12px}
+.dm .g3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.dm .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:8px 14px;border-radius:9px;background:var(--c);color:#fff;font-weight:700;font-size:13px;transition:filter .15s,transform .1s;white-space:nowrap}
+.dm .btn:hover{filter:brightness(1.08)}
+.dm .btn:active{transform:scale(.97)}
+.dm .btn.gh{background:#fff;color:var(--tx);border:1px solid var(--ln)}
+.dm .btn.sm{padding:5px 10px;font-size:12px}
+.dm .btn:disabled{opacity:.45;cursor:not-allowed}
+.dm input,.dm select,.dm textarea{border:1px solid var(--ln);background:#fff;border-radius:9px;padding:8px 11px;font-size:13px;outline:none;width:100%;color:var(--tx)}
+.dm input:focus,.dm select:focus,.dm textarea:focus{border-color:var(--c)}
+.dm label{font-size:12px;color:var(--mu);display:block;margin-bottom:4px}
+.dm .fld{margin-bottom:10px}
+.dm table{width:100%;border-collapse:collapse;font-size:12.5px}
+.dm th{font-weight:700;color:var(--mu);text-align:start;padding:7px 8px;border-bottom:1px solid var(--ln);font-size:11.5px;white-space:nowrap}
+.dm td{padding:8px;border-bottom:1px solid var(--ln);text-align:start;vertical-align:middle}
+.dm tr:last-child td{border-bottom:0}
+.dm .bd{display:inline-block;padding:2px 9px;border-radius:999px;font-size:11px;font-weight:700;white-space:nowrap;background:#EEF0F4;color:#555}
+.dm .bd.ok{background:#E2F4E9;color:#1F8A4C}.dm .bd.wa{background:#FFF2D6;color:#A86E00}.dm .bd.er{background:#FDE4E1;color:#B33A2B}.dm .bd.in{background:#E2ECFB;color:#2C5DB0}.dm .bd.c{background:var(--cl);color:var(--c)}
+.dm .chips{display:flex;gap:6px;flex-wrap:wrap}
+.dm .chip{padding:5px 12px;border-radius:999px;border:1px solid var(--ln);background:#fff;font-size:12.5px;cursor:pointer}
+.dm .chip.on{background:var(--c);border-color:var(--c);color:#fff}
+.dm .bars{display:flex;align-items:flex-end;gap:10px;height:130px;padding-top:8px}
+.dm .bars div{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;height:100%;justify-content:flex-end}
+.dm .bars i{display:block;width:100%;border-radius:6px 6px 2px 2px;background:var(--c);opacity:.85;transition:height .6s}
+.dm .bars i.l{opacity:.35}
+.dm .bars span{font-size:10.5px;color:var(--mu)}
+.dm .ltr{direction:ltr;unicode-bidi:isolate}
+.dm .mono{font-family:var(--mono);direction:ltr;unicode-bidi:isolate}
+.dm .empty{color:var(--mu);text-align:center;padding:26px 10px;font-size:12.5px}
+.dm .fade{animation:dmIn .35s ease both}
+@keyframes dmIn{from{opacity:0;transform:translateY(6px)}}
+.dm .tst{position:absolute;bottom:14px;inset-inline-start:50%;transform:translateX(-50%);background:#1B1C21;color:#fff;padding:8px 16px;border-radius:10px;font-size:12.5px;z-index:9;animation:dmIn .3s both;white-space:nowrap}
+html[dir=rtl] .dm .tst{transform:translateX(50%)}
+.dm .prog{height:8px;border-radius:9px;background:#ECEDF1;overflow:hidden}
+.dm .prog i{display:block;height:100%;background:var(--c);border-radius:9px;transition:width .5s}
+.dm .stepper{display:flex;gap:4px;align-items:center}
+.dm .stepper i{width:22px;height:5px;border-radius:5px;background:#E1E3EA}
+.dm .stepper i.on{background:var(--c)}
+.dm .ph{background:linear-gradient(135deg,var(--cl),#fff);border-radius:10px;display:grid;place-items:center;color:var(--c)}
+.dm .av{width:34px;height:34px;border-radius:50%;background:var(--cl);color:var(--c);display:grid;place-items:center;font-weight:800;flex:none;font-size:13px}
+.dm .term{background:#111318;color:#C8CCD6;font-family:var(--mono);font-size:12px;line-height:1.9;border-radius:10px;padding:12px 14px;direction:ltr;text-align:left;overflow:auto}
+.dm .term .g{color:#5BE08F}.dm .term .y{color:#F5C35B}.dm .term .b{color:#7AB4FF}.dm .term .r{color:#FF8A7A}.dm .term .d{color:#666C7C}
+
+/* ticket / chat */
+.dm .chat{display:flex;flex-direction:column;gap:8px;padding:14px;overflow:auto;height:330px;background:#EEF1F5}
+.dm .msg{max-width:76%;padding:8px 12px;border-radius:14px;font-size:13px;line-height:1.7;position:relative;animation:dmIn .25s both}
+.dm .msg.me{align-self:flex-start;background:var(--c);color:#fff;border-end-start-radius:4px}
+.dm .msg.ot{align-self:flex-end;background:#fff;border-end-end-radius:4px}
+.dm .msg .mt{display:flex;gap:4px;justify-content:flex-end;font-size:10.5px;opacity:.75;margin-top:2px;align-items:center}
+.dm .tick{font-size:11px;letter-spacing:-3px}
+.dm .tick.seen{color:#9FE7FF}
+.dm .typing{align-self:flex-end;background:#fff;border-radius:14px;padding:10px 14px;display:flex;gap:4px}
+.dm .typing i{width:6px;height:6px;border-radius:50%;background:#aaa;animation:dot 1s infinite}
+.dm .typing i:nth-child(2){animation-delay:.15s}.dm .typing i:nth-child(3){animation-delay:.3s}
+@keyframes dot{50%{transform:translateY(-4px);opacity:.4}}
+.dm .cin{display:flex;gap:8px;padding:10px;background:#fff;border-top:1px solid var(--ln)}
+.dm .ibtns{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.dm .ibtns button{background:rgba(255,255,255,.95);color:#2C5DB0;border:1px solid #D7E2F5;border-radius:9px;padding:5px 10px;font-size:12px;font-weight:700}
+
+/* phone */
+.dm .phone{width:290px;height:560px;border-radius:38px;background:#111;padding:10px;margin:0 auto;box-shadow:0 20px 40px -18px rgba(0,0,0,.5)}
+.dm .scr{width:100%;height:100%;border-radius:30px;overflow:hidden;background:#FBF8F3;position:relative;display:flex;flex-direction:column}
+.dm .notch{position:absolute;top:8px;inset-inline-start:50%;transform:translateX(-50%);width:90px;height:22px;border-radius:20px;background:#111;z-index:3}
+html[dir=rtl] .dm .notch{transform:translateX(50%)}
+
+/* ide */
+.dm.ide{background:#14161C;color:#C9CDD8}
+.dm.ide .top{background:#1B1E26;border-color:#252833;color:#C9CDD8}
+.dm .idel{display:grid;grid-template-columns:150px 1fr 250px;height:440px}
+.dm .tree{border-inline-end:1px solid #252833;padding:10px;font-size:12px;font-family:var(--mono);direction:ltr;text-align:left}
+.dm .tree p{padding:2px 6px;border-radius:5px;cursor:default;margin:0}
+.dm .tree p.on{background:#252a36;color:#fff}
+.dm .code{font-family:var(--mono);font-size:12px;line-height:1.95;direction:ltr;text-align:left;padding:10px 0;overflow:auto;white-space:pre}
+.dm .code .l{display:block;padding:0 12px}
+.dm .code .l em{display:inline-block;width:26px;color:#4A5063;font-style:normal}
+.dm .code .l.new{background:rgba(91,224,143,.1);border-inline-start:2px solid #5BE08F}
+.dm .hk{color:#C792EA}.dm .hs{color:#C3E88D}.dm .hf{color:#82AAFF}.dm .hc{color:#5C6380}.dm .hn{color:#F78C6C}
+.dm .ai{border-inline-start:1px solid #252833;display:flex;flex-direction:column;min-width:0}
+.dm .ai .chat{background:#171A21;height:auto;flex:1}
+.dm .ai .msg.ot{background:#222633;color:#C9CDD8}
+.dm .ai .cin{background:#1B1E26;border-color:#252833}
+.dm .ai .cin input{background:#14161C;border-color:#2b2f3c;color:#fff}
+.dm .sb{display:flex;justify-content:space-between;padding:3px 12px;font-size:11px;background:var(--c);color:#fff}
+
+/* site mock */
+.dm .snav{display:flex;align-items:center;gap:16px;padding:12px 22px;background:#fff;border-bottom:1px solid var(--ln);font-size:13px}
+.dm .snav .lg{font-weight:800;font-size:15px;color:var(--c)}
+.dm .snav a{color:var(--mu);cursor:pointer}
+.dm .snav a.on{color:var(--tx);font-weight:700}
+.dm .shero{padding:28px 22px;background:var(--hero,linear-gradient(120deg,var(--cl),#fff));display:grid;grid-template-columns:1.2fr 1fr;gap:20px;align-items:center}
+.dm .shero h4{font-size:22px;font-weight:850;line-height:1.5;margin:0 0 6px}
+.dm .prods{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.dm .prod{background:#fff;border:1px solid var(--ln);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.dm .prod .ph{height:92px;border-radius:0}
+.dm .prod .in{padding:10px;display:flex;flex-direction:column;gap:4px;flex:1}
+.dm .prod b{font-size:13px}
+
+/* roster */
+.dm .rost td,.dm .rost th{text-align:center;font-size:12px}
+.dm .rost td.n{font-weight:700}
+.dm .kan{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.dm .kan .col{background:#EEF0F4;border-radius:10px;padding:8px;min-height:180px}
+.dm .kan .it{background:#fff;border-radius:8px;padding:7px 9px;margin-top:6px;font-size:12px;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.dm .tree2 .nd{display:flex;align-items:center;gap:8px;padding:6px 10px;border-radius:8px;background:#fff;border:1px solid var(--ln);margin:5px 0}
+.dm .tree2 .kids{padding-inline-start:22px;border-inline-start:2px dashed var(--ln);margin-inline-start:12px}
+.dm .hl{background:#FFF6DA!important}
+.dm .slot{padding:6px 0;border-radius:8px;border:1px solid var(--ln);background:#fff;font-size:12.5px;text-align:center;cursor:pointer}
+.dm .slot.on{background:var(--c);color:#fff;border-color:var(--c)}
+.dm .slot.off{opacity:.35;text-decoration:line-through;cursor:not-allowed}
+.dm .drop{border:2px dashed var(--ln);border-radius:12px;padding:22px;text-align:center;background:#fff;cursor:pointer;transition:.2s}
+.dm .drop:hover{border-color:var(--c);background:var(--cl)}
+.dm svg.ch{width:100%;height:auto;overflow:visible}
+
+/* ===== responsive: by the demo's own width (container), so previews stay desktop-like ===== */
+.dmw{container-type:inline-size;container-name:dm}
+@container dm (max-width:700px){
+  .dm{font-size:14px;border-radius:14px}
+  .dm .top{flex-wrap:wrap;padding:12px 14px;row-gap:8px}
+  .dm .top .sp{flex-basis:0}
+  .dm .body,.dm .main{padding:12px}
+  .dm .lay{grid-template-columns:minmax(0,1fr)!important;min-height:0}
+  .dm .side{flex-direction:row;overflow-x:auto;padding:8px;gap:4px;scrollbar-width:none}
+  .dm .side::-webkit-scrollbar{display:none}
+  .dm .side .hd,.dm .side .ft{display:none}
+  .dm .side button{width:auto;white-space:nowrap;flex:none;padding:8px 12px}
+  .dm .kpis{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .dm .kpi b{font-size:17px}
+  .dm .g2,.dm .g3{grid-template-columns:minmax(0,1fr)!important}
+  .dm .shero{grid-template-columns:minmax(0,1fr);padding:20px 14px}
+  .dm .shero .ph{display:none}
+  .dm .shero h4{font-size:19px}
+  .dm .snav{flex-wrap:wrap;gap:6px 14px;padding:12px 14px}
+  .dm .snav .sp{display:none}
+  .dm .prods{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .dm .idel{grid-template-columns:minmax(0,1fr);height:auto}
+  .dm .tree{display:none}
+  .dm .code{max-height:240px}
+  .dm .ai{border-inline-start:0;border-top:1px solid #252833}
+  .dm .ai .chat{height:240px}
+  .dm .kan{grid-template-columns:repeat(4,minmax(150px,1fr));overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+  .dm .kan .col{scroll-snap-align:start}
+  .dm .hide-m{display:none!important}
+  .dm .show-m{display:flex!important}
+  .dm table{font-size:12px}
+  .dm .tw{overflow-x:auto}
+  .dm .chat{height:min(380px,55vh)}
+  .dm .msg{max-width:86%}
+  .dm .btn{min-height:38px}
+  .dm .btn.sm{min-height:32px}
+  .dm .chip{padding:7px 13px}
+  .dm input,.dm select,.dm textarea{font-size:16px;padding:10px 12px}
+  .dm .term{height:auto!important;max-height:220px}
+  .dm .slots{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+  .dm .roster-side{order:2}
+  /* phone mockups become the real screen on a phone */
+  .dm.phonewrap{padding:0!important;background:none!important}
+  .dm .phone{width:100%;height:min(640px,78vh);border-radius:16px;padding:0;background:none;box-shadow:none}
+  .dm .scr{border-radius:16px;border:1px solid var(--ln)}
+  .dm .notch{display:none}
+  .dm .scr .phead{padding-top:16px!important}
+}
+.dm .show-m{display:none}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<header class="top" id="top">
+  <!-- Temporarily hidden: <a class="pbar" href="pricing/"><span data-i18n="barPrice">تعرفه طراحی سایت و فروشگاه ۱۴۰۵</span><b data-i18n="barPriceB">مشاهده قیمت‌ها ←</b></a> -->
+  <div class="wrap nav">
+    <a href="#home" class="brand" aria-label="علیرضا سخاوی">
+      <svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="11" fill="#16171B"/><path d="M12 29V17l8-6 8 6v12" fill="none" stroke="#E9A06F" stroke-width="2.4" stroke-linejoin="round"/><path d="M17 29v-7h6v7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/><circle cx="20" cy="17.5" r="1.8" fill="#E9A06F"/></svg>
+      <span class="t"><span data-i18n="brand">علیرضا سخاوی</span><small data-i18n="brandSub">طراحی سایت و نرم‌افزار اختصاصی</small></span>
+    </a>
+    <nav class="links" id="links">
+      <a href="#home" data-i18n="nHome">خانه</a>
+      <!-- Temporarily hidden: <a href="pricing/" class="lp" data-i18n="nPrice">تعرفه‌ها</a> -->
+      <a href="#work" data-i18n="nWork">نمونه‌کارها</a>
+      <a href="#about" data-i18n="nAbout">درباره من</a>
+      <a href="#services" data-i18n="nSvc">خدمات</a>
+      <a href="#process" data-i18n="nProc">روند کار</a>
+      <a href="#faq" data-i18n="nFaq">سوالات</a>
+      <a href="#contact" data-i18n="nContact">تماس</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language"><button data-lang="fa" class="on">FA</button><button data-lang="en">EN</button></div>
+    <a href="#contact" class="btn btn-dark start" data-i18n="ctaStart">شروع پروژه</a>
+    <button class="burger" id="burger" aria-label="منو" aria-expanded="false"><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="wrap hero" id="home">
+  <div>
+    <span class="eyebrow rv"><i></i><span data-i18n="eyebrow">توسعه‌دهنده مستقل نرم‌افزار · یزد</span></span>
+    <h1 class="rv" data-i18n="h1">نرم‌افزاری که کسب‌وکارتان لازم دارد، <em>زودتر از آنچه فکر می‌کنید</em></h1>
+    <p class="lead rv" data-i18n="lead">از وب‌سایت و فروشگاه آنلاین تا ERP، اتوماسیون اداری و نرم‌افزار دسکتاپ. برای سرعت بیشتر از ابزارهای هوش مصنوعی هم کمک می‌گیرم، اما طراحی، بازبینی، تست و تحویل تک‌تک بخش‌ها با خودم است.</p>
+    <div class="cta rv">
+      <!-- Temporarily hidden: <a href="pricing/" class="btn btn-price"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg><span data-i18n="ctaPrice">مشاهده تعرفه‌ها</span></a> -->
+      <a href="#work" class="btn btn-acc"><span data-i18n="ctaWork">دیدن نمونه‌کارها</span> <span aria-hidden="true" class="arr">←</span></a>
+      <a href="#contact" class="btn btn-line" data-i18n="ctaReq">ثبت درخواست پروژه</a>
+    </div>
+    <div class="stats rv">
+      <div><b data-i18n="st1n">۱۳</b><span data-i18n="st1">پروژه اجراشده</span></div>
+      <div><b data-i18n="st2n">۱۹</b><span data-i18n="st2">دموی تعاملی در همین صفحه</span></div>
+      <div><b data-i18n="st3n">۱۳+</b><span data-i18n="st3">نوع نرم‌افزار قابل ساخت</span></div>
+    </div>
+  </div>
+  <div class="rv">
+    <div class="agent" aria-label="نمایش روند ساخت پروژه با هوش مصنوعی">
+      <div class="agent-h"><i></i><i></i><i></i><b class="mono">project · build</b></div>
+      <div class="agent-b" id="agent"></div>
+    </div>
+    <p class="agent-note" data-i18n="agentNote">نمونه‌ای از روند ساخت یک پروژه</p>
+  </div>
+</section>
+<div class="wrap tech rv"><b data-i18n="techT">ابزارها:</b><span>React</span><span>Node.js</span><span>PHP · Laravel</span><span>Python</span><span>SQL Server · MySQL</span><span>WordPress</span><span>Electron</span><span data-i18n="techRtl">فارسی و راست‌به‌چپ</span></div>
+
+<section class="sec" id="work">
+  <div class="wrap">
+    <div class="sec-h rv">
+      <div><div class="kicker" data-i18n="k1">۰۱ · نمونه‌کارها</div><h2 data-i18n="workH">کارهایی که ساخته‌ام و می‌توانم بسازم</h2></div>
+      <p data-i18n="workP">روی هر کارت کلیک کنید تا دموی تعاملی‌اش باز شود. همه دموها داخل همین صفحه اجرا می‌شوند و نیازی به نصب ندارند.</p>
+    </div>
+    <div class="filters rv" id="filters">
+      <button data-f="all" class="on"><span data-i18n="fAll">همه</span><span class="c" data-c="all"></span></button>
+      <button data-f="real"><span data-i18n="fReal">پروژه‌های اجراشده</span><span class="c" data-c="real"></span></button>
+      <button data-f="sim"><span data-i18n="fSim">نمونه‌های قابل ساخت</span><span class="c" data-c="sim"></span></button>
+    </div>
+    <div class="note rv"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 7v4M8 4.6v.1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span data-i18n="workNote">به‌خاطر محرمانگی اطلاعات کارفرماها، دموها نسخه ساده‌شده‌ی پروژه‌ها با داده‌های ساختگی‌اند. نسخه کامل را در جلسه حضوری یا آنلاین نشان می‌دهم. «نمونه‌های قابل ساخت» شبیه‌سازی کارهایی است که سفارش می‌گیرم.</span></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="sec" id="about">
+  <div class="wrap about">
+    <div class="txt rv">
+      <div class="kicker" data-i18n="k2">۰۲ · درباره من</div>
+      <h2 data-i18n="aboutH">برنامه‌نویس، نه اپراتور هوش مصنوعی</h2>
+      <p style="margin-top:18px" data-i18n="aboutP1">من علیرضا سخاوی هستم، توسعه‌دهنده نرم‌افزار از یزد. سال‌ها روی سامانه‌های سازمانی، پایگاه داده و پنل‌های مدیریتی کار کرده‌ام و حالا به‌صورت مستقل برای شرکت‌ها و کسب‌وکارها نرم‌افزار می‌سازم.</p>
+      <p data-i18n="aboutP2">هوش مصنوعی برای من مثل یک تیم توسعه‌ی همیشه آماده است: کدهای تکراری، تست‌ها و ساختار اولیه را در چند ساعت می‌سازد. اما معماری، امنیت، منطق کار و کیفیت نهایی کار خودم است. نتیجه برای شما: تحویل سریع‌تر، هزینه منصفانه‌تر و همان کیفیت.</p>
+      <div class="compare">
+        <h4 data-i18n="cmpH">زمان تحویل یک پنل مدیریت متوسط (تقریبی)</h4>
+        <div class="cmp-row"><span data-i18n="cmp1">روش سنتی</span><div class="b"><i style="width:100%"></i></div></div>
+        <div class="cmp-row ai"><span data-i18n="cmp2">با هوش مصنوعی</span><div class="b"><i style="width:34%"></i></div></div>
+        <small data-i18n="cmpNote">بسته به پروژه فرق می‌کند؛ زمان دقیق بعد از نیازسنجی اعلام می‌شود.</small>
+      </div>
+    </div>
+    <div class="pillars">
+      <div class="pill rv"><div class="n"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><h4 data-i18n="p1h">سرعت چند برابری</h4><p data-i18n="p1">ایجنت‌های هوش مصنوعی بخش زمان‌بر کدنویسی را انجام می‌دهند؛ نسخه اولیه را خیلی زودتر می‌بینید.</p></div>
+      <div class="pill rv"><div class="n"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 12 2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></div><h4 data-i18n="p2h">بازبینی انسانی</h4><p data-i18n="p2">هر خط کد قبل از تحویل خوانده، تست و اصلاح می‌شود. مسئولیت کیفیت با من است.</p></div>
+      <div class="pill rv"><div class="n"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div><h4 data-i18n="p3h">امنیت و محرمانگی</h4><p data-i18n="p3">اطلاعات حساس شما وارد ابزارهای هوش مصنوعی نمی‌شود. کنترل دسترسی سمت سرور و قابل نصب روی سرور خودتان.</p></div>
+      <div class="pill rv"><div class="n"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></div><h4 data-i18n="p4h">تحویل مرحله‌به‌مرحله</h4><p data-i18n="p4">در هر مرحله نتیجه را می‌بینید و تأیید می‌کنید؛ پرداخت هم مرحله‌ای است.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-h rv">
+      <div><div class="kicker" data-i18n="k3">۰۳ · خدمات</div><h2 data-i18n="svcH">تقریباً هر نرم‌افزاری که کسب‌وکارتان لازم دارد</h2></div>
+      <p data-i18n="svcP">کنار هر خدمت، پروژه‌ی مرتبطی که قبلاً انجام داده‌ام آمده است. روی آن بزنید تا دمویش را ببینید.</p>
+    </div>
+    <div class="svc" id="svc"></div>
+  </div>
+</section>
+
+<section class="sec" id="process">
+  <div class="wrap">
+    <div class="sec-h rv">
+      <div><div class="kicker" data-i18n="k4">۰۴ · روند کار</div><h2 data-i18n="procH">از گفتگوی اول تا نسخه نهایی</h2></div>
+      <p data-i18n="procP">هوش مصنوعی در هر مرحله کمک می‌کند، اما تصمیم‌ها و کنترل کیفیت با من است.</p>
+    </div>
+    <div class="steps rv" id="steps"></div>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="wrap">
+    <div class="sec-h rv"><div><div class="kicker" data-i18n="k5">۰۵ · سوالات متداول</div><h2 data-i18n="faqH">سوال‌هایی که معمولاً می‌پرسند</h2></div></div>
+    <div class="faq" id="faqList"></div>
+  </div>
+</section>
+
+<section class="sec" id="contact">
+  <div class="wrap">
+    <div class="contact rv">
+      <div class="side">
+        <div class="kicker" data-i18n="k6">۰۶ · تماس</div>
+        <h2 data-i18n="cH">پروژه‌تان را تعریف کنید</h2>
+        <p data-i18n="cP">مشاوره و برآورد اولیه رایگان است. نیازتان را بنویسید؛ معمولاً همان روز جواب می‌دهم.</p>
+        <div class="ch">
+          <a href="tel:+989045468274"><span class="i"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span><span><small data-i18n="cCall">تماس مستقیم</small><b class="mono">0904 546 8274</b></span></a>
+          <a href="sms:+989045468274"><span class="i"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><span><small data-i18n="cSms">پیامک</small><b data-i18n="cSmsB">ارسال پیام متنی</b></span></a>
+          <a href="#work"><span class="i"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="10" r="3"/><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/></svg></span><span><small data-i18n="cLoc">محل کار</small><b data-i18n="cLocB">یزد · همکاری حضوری و دورکاری</b></span></a>
+        </div>
+        <p class="trust" data-i18n="trust">قرارداد مکتوب و در صورت نیاز تعهدنامه عدم افشا · امکان نصب روی سرور خودتان · تحویل سورس‌کد و پشتیبانی پس از تحویل</p>
+      </div>
+      <form class="cf" id="cf" novalidate>
+        <div class="f"><label for="fn" data-i18n="fName">نام و نام خانوادگی</label><input id="fn" required autocomplete="name"></div>
+        <div class="f"><label for="fp" data-i18n="fPhone">شماره تماس</label><input id="fp" required inputmode="tel" autocomplete="tel" dir="ltr"></div>
+        <div class="f"><label for="fc" data-i18n="fCo">شرکت یا برند (اختیاری)</label><input id="fc" autocomplete="organization"></div>
+        <div class="f"><label for="fs" data-i18n="fSvc">نوع پروژه</label><select id="fs"></select></div>
+        <div class="f"><label for="fb" data-i18n="fBudget">بودجه تقریبی</label><select id="fb"></select></div>
+        <div class="f"><label for="ft" data-i18n="fTime">زمان مدنظر</label><select id="ft"></select></div>
+        <div class="f full"><label for="fd" data-i18n="fDesc">توضیح پروژه</label><textarea id="fd" required data-ph="fDescPh" placeholder="مثلاً: یک پنل برای ثبت سفارش نماینده‌ها و گزارش فروش ماهانه می‌خواهم..."></textarea></div>
+        <div class="row"><button class="btn btn-acc" type="submit" data-i18n="fSend">آماده‌سازی درخواست</button><small data-i18n="fHint">متن درخواست شما برای ارسال با پیامک یا کپی آماده می‌شود.</small></div>
+        <div class="row"><span class="err" id="ferr" role="alert" data-i18n="fErr">لطفاً نام، شماره تماس و توضیح پروژه را وارد کنید.</span></div>
+        <div class="fout f full" id="fout" hidden><b data-i18n="foutH">درخواست شما آماده است</b><span class="muted" data-i18n="foutP">با پیامک بفرستید، یا متن را کپی کنید و به شماره ۰۹۰۴۵۴۶۸۲۷۴ پیام بدهید.</span><pre id="foutTxt"></pre><div class="row"><a class="btn btn-acc" id="fSms" href="sms:+989045468274" data-i18n="fSms">باز کردن پیامک</a><button type="button" class="btn btn-line" id="fCopy" style="border-color:#fff;color:#fff" data-i18n="fCopy">کپی متن</button></div></div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><a href="#home" class="brand"><svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="11" fill="#16171B"/><path d="M12 29V17l8-6 8 6v12" fill="none" stroke="#E9A06F" stroke-width="2.4" stroke-linejoin="round"/><path d="M17 29v-7h6v7" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/><circle cx="20" cy="17.5" r="1.8" fill="#E9A06F"/></svg><span data-i18n="brand">علیرضا سخاوی</span></a><p data-i18n="footP">طراحی و ساخت وب‌سایت، سامانه‌های سازمانی و نرم‌افزارهای اختصاصی؛ سریع، دقیق و با پشتیبانی.</p></div>
+      <nav><!-- Temporarily hidden: <a href="pricing/" data-i18n="nPrice">تعرفه‌ها</a> --><a href="#work" data-i18n="nWork">نمونه‌کارها</a><a href="#about" data-i18n="nAbout">درباره من</a><a href="#services" data-i18n="nSvc">خدمات</a><a href="#process" data-i18n="nProc">روند کار</a><a href="#contact" data-i18n="nContact">تماس</a></nav>
+    </div>
+    <div class="copy"><span data-i18n="copy">© ۱۴۰۵ علیرضا سخاوی. تمام حقوق محفوظ است.</span><span data-i18n="copy2">ساخته‌شده در یزد</span></div>
+  </div>
+</footer>
+
+<dialog class="modal" id="modal" aria-labelledby="mTitle" tabindex="-1">
+  <div class="mh"><h3 id="mTitle"></h3><span class="u mono" id="mUrl"></span><button class="x" id="mClose" aria-label="بستن">×</button></div>
+  <div class="mb"><div id="mBody"></div><p class="mf" id="mFoot"></p></div>
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* ===== demo helpers ===== */
+const t=(fa,en)=>LANG==='fa'?fa:en;
+const P=a=>Array.isArray(a)?(LANG==='fa'?a[0]:a[1]):a;
+const N=n=>new Intl.NumberFormat(LANG==='fa'?'fa-IR':'en-US').format(n);
+const PC=()=>LANG==='fa'?'٪':'%';
+const TM=n=>N(n)+' '+t('تومان','Toman');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const nowT=()=>new Intl.DateTimeFormat(LANG==='fa'?'fa-IR':'en-US',{hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date());
+const toEn=s=>String(s).replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d)).replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d));
+function dtoast(root,msg){const o=root.querySelector('.tst');if(o)o.remove();const d=document.createElement('div');d.className='tst';d.textContent=msg;root.querySelector('.dm').appendChild(d);setTimeout(()=>d.remove(),2600)}
+const IC={
+ dash:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>',
+ box:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg>',
+ cart:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L21 7H6"/></svg>',
+ coin:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .8 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6v2M12 16v2"/></svg>',
+ user:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>',
+ key:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3"/></svg>',
+ frame:'<svg width="44" height="44" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="7" y="7" width="34" height="34" rx="2"/><rect x="13" y="13" width="22" height="22"/><path d="m13 31 7-7 5 5 4-4 6 6"/></svg>',
+ send:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></svg>'
+};
+
+/* ============ 1. Shetab ERP ============ */
+function dShetab(root,pv){
+  const months=[['خرداد','Jun'],['تیر','Jul'],['مرداد','Aug'],['شهریور','Sep'],['مهر','Oct'],['آبان','Nov']];
+  const sales=[62,71,58,84,93,108];
+  const inv=[[['ورق گالوانیزه ۰٫۵','Galvanized sheet 0.5'],420,['برگ','sheets'],150],[['پیچ M8','M8 bolt'],3200,['عدد','pcs'],5000],[['رنگ پودری سفید','White powder paint'],85,['کیلو','kg'],100],[['پروفیل ۴۰×۴۰','Profile 40×40'],260,['شاخه','bars'],80],[['کارتن بسته‌بندی','Packing carton'],1150,['عدد','pcs'],400]];
+  const orders=[['1042',['صنایع فولاد کویر','Kavir Steel Ind.'],184500000,2],['1041',['شرکت پارس‌سازه','Pars Sazeh Co.'],96200000,3],['1040',['کارخانه نخ ریسان','Risan Yarn Mill'],47800000,1],['1039',['تعاونی کشاورزی مهریز','Mehriz Agri Co-op'],22600000,3]];
+  const st=[['پیش‌فاکتور','Quote','in'],['تأیید شد','Approved','wa'],['در حال تولید','In production','c'],['تحویل شد','Delivered','ok']];
+  const staff=[[['حسین کریمی','Hossein Karimi'],['سرپرست تولید','Production lead'],1],[['زهرا موسوی','Zahra Mousavi'],['حسابدار','Accountant'],1],[['امیر جعفری','Amir Jafari'],['انباردار','Warehouse'],0],[['نرگس طاهری','Narges Taheri'],['کارشناس فروش','Sales'],1],[['رضا دهقان','Reza Dehghan'],['اپراتور CNC','CNC operator'],1]];
+  let view='dash',lic={state:'ok',last:t('۱۲ دقیقه پیش','12 min ago')};
+  const mods=[['dash',t('داشبورد','Dashboard'),IC.dash],['inv',t('انبار','Inventory'),IC.box],['sales',t('فروش','Sales'),IC.cart],['fin',t('مالی','Finance'),IC.coin],['hr',t('پرسنل','People'),IC.user],['lic',t('لایسنس','License'),IC.key]];
+  const ordTbl=(rows)=>`<div class="tw"><table><tr><th>${t('شماره','No.')}</th><th>${t('مشتری','Customer')}</th><th>${t('مبلغ','Amount')}</th><th>${t('وضعیت','Status')}</th></tr>${rows.map(o=>`<tr><td class="mono">#${o[0]}</td><td>${P(o[1])}</td><td>${TM(o[2])}</td><td><span class="bd ${st[o[3]][2]}">${P(st[o[3]])}</span></td></tr>`).join('')}</table></div>`;
+  function main(){
+    if(view==='dash')return `<div class="kpis">
+      <div class="kpi"><small>${t('فروش آبان','Nov sales')}</small><b>${N(108)} ${t('م.ت','M')}</b><em>▲ ${N(16)}${PC()}</em></div>
+      <div class="kpi"><small>${t('سفارش‌های باز','Open orders')}</small><b>${N(23)}</b><em>▲ ${N(4)}</em></div>
+      <div class="kpi"><small>${t('اقلام زیر حد','Low stock')}</small><b>${N(2)}</b><em class="dn">${t('نیاز به خرید','Reorder')}</em></div>
+      <div class="kpi"><small>${t('حضور امروز','Present today')}</small><b>${N(41)}/${N(44)}</b><em>${N(93)}${PC()}</em></div></div>
+      <div class="g2"><div class="dc"><h6>${t('فروش ۶ ماه اخیر (میلیون تومان)','Sales, last 6 months (M Toman)')}</h6><div class="bars">${sales.map((v,i)=>`<div><span>${N(v)}</span><i style="height:${v/1.15}%" class="${i<5?'l':''}"></i><span>${P(months[i])}</span></div>`).join('')}</div></div>
+      <div class="dc"><h6>${t('آخرین سفارش‌ها','Latest orders')}</h6>${ordTbl(orders.slice(0,3))}</div></div>`;
+    if(view==='inv')return `<div class="row" style="margin-bottom:12px"><h5 style="margin:0">${t('موجودی انبار مرکزی','Central warehouse stock')}</h5><span class="sp"></span><button class="btn sm gh" data-a="po">${t('صدور درخواست خرید','Create purchase request')}</button></div><div class="dc"><div class="tw"><table><tr><th>${t('کالا','Item')}</th><th>${t('موجودی','Stock')}</th><th>${t('حداقل','Min')}</th><th>${t('وضعیت','Status')}</th></tr>${inv.map(r=>`<tr class="${r[1]<r[3]?'hl':''}"><td>${P(r[0])}</td><td>${N(r[1])} ${P(r[2])}</td><td>${N(r[3])}</td><td>${r[1]<r[3]?`<span class="bd er">${t('زیر حد سفارش','Below min')}</span>`:`<span class="bd ok">${t('کافی','OK')}</span>`}</td></tr>`).join('')}</table></div></div>`;
+    if(view==='sales')return `<h5>${t('سفارش‌های فروش','Sales orders')}</h5><div class="dc">${ordTbl(orders)}</div><p class="mu" style="margin-top:10px;font-size:12px">${t('روی هر سفارش، صدور فاکتور، کسر از انبار و ثبت سند حسابداری به‌صورت خودکار انجام می‌شود.','Each order automatically issues an invoice, deducts stock and posts the accounting entry.')}</p>`;
+    if(view==='fin')return `<div class="kpis" style="grid-template-columns:repeat(3,1fr)"><div class="kpi"><small>${t('موجودی نقد و بانک','Cash & bank')}</small><b>${N(1.42)} ${t('میلیارد','B')}</b></div><div class="kpi"><small>${t('مطالبات','Receivables')}</small><b>${N(684)} ${t('م.ت','M')}</b></div><div class="kpi"><small>${t('بدهی به تأمین‌کنندگان','Payables')}</small><b>${N(312)} ${t('م.ت','M')}</b></div></div><div class="dc"><h6>${t('چک‌های سررسید این هفته','Cheques due this week')}</h6><table><tr><th>${t('طرف حساب','Party')}</th><th>${t('مبلغ','Amount')}</th><th>${t('نوع','Type')}</th></tr><tr><td>${t('فولاد کویر','Kavir Steel')}</td><td>${TM(85000000)}</td><td><span class="bd ok">${t('دریافتنی','Receivable')}</span></td></tr><tr><td>${t('رنگ‌سازی آریا','Aria Paints')}</td><td>${TM(34500000)}</td><td><span class="bd er">${t('پرداختنی','Payable')}</span></td></tr></table></div>`;
+    if(view==='hr')return `<h5>${t('پرسنل و حضور امروز','Staff & attendance')}</h5><div class="dc"><table><tr><th>${t('نام','Name')}</th><th>${t('سمت','Role')}</th><th>${t('وضعیت','Status')}</th></tr>${staff.map(s=>`<tr><td><div class="row" style="flex-wrap:nowrap"><span class="av">${P(s[0])[0]}</span>${P(s[0])}</div></td><td>${P(s[1])}</td><td>${s[2]?`<span class="bd ok">${t('حاضر','Present')}</span>`:`<span class="bd wa">${t('مرخصی','On leave')}</span>`}</td></tr>`).join('')}</table></div>`;
+    if(view==='lic')return `<h5>${t('وضعیت لایسنس نرم‌افزار','Software license')}</h5><div class="dc" style="max-width:520px"><div class="row" style="margin-bottom:10px"><span class="bd ${lic.state==='ok'?'ok':'wa'}">${lic.state==='ok'?t('معتبر','Valid'):t('در حال بررسی…','Checking…')}</span><span class="mu" style="font-size:12px">${t('آخرین بررسی:','Last check:')} ${lic.last}</span></div>
+      <table><tr><td class="mu">${t('شناسه سخت‌افزار','Hardware ID')}</td><td class="mono">7F3A-91C2-DD04-B8E1</td></tr><tr><td class="mu">${t('اعتبار تا','Valid until')}</td><td>${t('۳۰ اسفند ۱۴۰۵','2027-03-20')}</td></tr><tr><td class="mu">${t('مهلت آفلاین','Offline grace')}</td><td>${t('۷ روز','7 days')}</td></tr><tr><td class="mu">${t('ماژول حیاتی','Core module')}</td><td>${t('کامپایل‌شده و امضاشده','Compiled & signed')}</td></tr></table>
+      <button class="btn" style="margin-top:12px" data-a="hb" ${lic.state!=='ok'?'disabled':''}>${t('بررسی اعتبار با سرور','Verify with server')}</button></div>
+      <p class="mu" style="margin-top:10px;font-size:12px">${t('لایسنس به سخت‌افزار مشتری قفل است و نرم‌افزار به‌صورت دوره‌ای اعتبارش را از سرور توسعه‌دهنده می‌گیرد.','The license is locked to the customer’s hardware and periodically renewed from the vendor’s server.')}</p>`;
+  }
+  function draw(){root.innerHTML=`<div class="dm" style="--c:#E07A3F;--cl:#FCEBDF;--sd:#1A1D29"><div class="lay"><aside class="side"><div class="hd"><span class="lg" style="width:26px;height:26px;border-radius:7px;background:#E07A3F;display:grid;place-items:center">${t('ش','S')}</span>${t('شتاب','Shetab')}</div>${mods.map(m=>`<button data-v="${m[0]}" class="${view===m[0]?'on':''}">${m[2]}${m[1]}</button>`).join('')}<div class="ft">${t('نصب روی سرور مشتری','On-premise install')}</div></aside><div class="main fade">${main()}</div></div></div>`}
+  draw();if(pv)return;
+  root.onclick=e=>{const b=e.target.closest('button');if(!b)return;
+    if(b.dataset.v){view=b.dataset.v;draw()}
+    if(b.dataset.a==='po')dtoast(root,t('درخواست خرید برای ۲ قلم زیر حد صادر شد','Purchase request issued for 2 low-stock items'));
+    if(b.dataset.a==='hb'){lic.state='chk';draw();setTimeout(()=>{lic={state:'ok',last:t('همین الان','just now')};if(view==='lic')draw();dtoast(root,t('توکن جدید دریافت شد · اعتبار تا ۲۴ ساعت','New token received · valid 24h'))},1400)}
+  };
+}
+
+/* ============ 2. School automation ============ */
+function dSchool(root,pv){
+  let tab='grades';
+  const subj=[[['ریاضی','Math'],18.5],[['علوم','Science'],19],[['ادبیات فارسی','Persian lit.'],17.25],[['زبان انگلیسی','English'],19.75],[['مطالعات اجتماعی','Social studies'],16.5]];
+  const inst=[[['قسط اول','1st installment'],['۱۵ مهر','Oct 7'],12000000,1],[['قسط دوم','2nd installment'],['۱۵ آبان','Nov 6'],12000000,1],[['قسط سوم','3rd installment'],['۱۵ آذر','Dec 6'],12000000,0],[['قسط چهارم','4th installment'],['۱۵ دی','Jan 5'],12000000,0]];
+  function body(){
+    if(tab==='grades')return `<div class="dc"><h6>${t('کارنامه میان‌ترم','Mid-term report')}</h6>${subj.map(s=>`<div style="margin:8px 0"><div class="row"><span>${P(s[0])}</span><span class="sp"></span><b>${N(s[1])}</b></div><div class="prog"><i style="width:${s[1]*5}%"></i></div></div>`).join('')}<div class="row" style="margin-top:10px"><span class="mu">${t('معدل','GPA')}</span><span class="sp"></span><b style="font-size:17px">${N(18.2)}</b></div></div>`;
+    if(tab==='fee'){const rem=inst.filter(i=>!i[3]).reduce((a,i)=>a+i[2],0);
+      return `<div class="kpis" style="grid-template-columns:1fr 1fr"><div class="kpi"><small>${t('کل شهریه','Total fee')}</small><b>${TM(48000000)}</b></div><div class="kpi"><small>${t('مانده','Remaining')}</small><b style="color:${rem?'#B33A2B':'#1F8A4C'}">${TM(rem)}</b></div></div><div class="dc"><table><tr><th>${t('قسط','Installment')}</th><th>${t('سررسید','Due')}</th><th>${t('مبلغ','Amount')}</th><th></th></tr>${inst.map((i,k)=>`<tr><td>${P(i[0])}</td><td>${P(i[1])}</td><td>${TM(i[2])}</td><td>${i[3]?`<span class="bd ok">${t('پرداخت شد','Paid')}</span>`:`<button class="btn sm" data-pay="${k}">${t('پرداخت آنلاین','Pay online')}</button>`}</td></tr>`).join('')}</table></div>`}
+    const days=Array.from({length:20},(_,i)=>i===6?'a':i===13?'l':'p');
+    return `<div class="dc"><h6>${t('حضور و غیاب آذر','Attendance this month')}</h6><div style="display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin:10px 0">${days.map((d,i)=>`<div title="${i+1}" style="height:30px;border-radius:7px;display:grid;place-items:center;font-size:11px;background:${d==='p'?'#E2F4E9':d==='a'?'#FDE4E1':'#FFF2D6'}">${N(i+1)}</div>`).join('')}</div><div class="row mu" style="font-size:12px"><span class="bd ok">${t('حاضر','Present')} ${N(18)}</span><span class="bd er">${t('غایب','Absent')} ${N(1)}</span><span class="bd wa">${t('تأخیر','Late')} ${N(1)}</span></div></div>`;
+  }
+  function draw(){root.innerHTML=`<div class="dm" style="--c:#2E7D5B;--cl:#DDF0E6"><div class="top"><span class="lg">${t('ع','O')}</span><div><b>${t('پنل والدین · مدرسه عروج اندیشه','Parent portal · Orouj Andisheh School')}</b><div class="mu">${t('سال تحصیلی ۱۴۰۶–۱۴۰۵','School year 2026–27')}</div></div><span class="sp"></span><span class="bd c">${t('۳ پیام جدید','3 new messages')}</span></div>
+    <div class="body"><div class="dc row" style="margin-bottom:12px"><span class="av" style="width:46px;height:46px;font-size:17px">${t('م','M')}</span><div><b>${t('محمد رضایی','Mohammad Rezaei')}</b><div class="mu" style="font-size:12px">${t('پایه نهم · کلاس ۹/۲ · کد ۴۰۲۱۷','Grade 9 · Class 9/2 · ID 40217')}</div></div><span class="sp"></span><div class="chips">${[['grades',t('نمرات','Grades')],['fee',t('شهریه','Tuition')],['att',t('حضور و غیاب','Attendance')]].map(x=>`<button class="chip ${tab===x[0]?'on':''}" data-t="${x[0]}">${x[1]}</button>`).join('')}</div></div><div class="fade">${body()}</div></div></div>`}
+  draw();if(pv)return;
+  root.onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.t){tab=b.dataset.t;draw()}if(b.dataset.pay){inst[+b.dataset.pay][3]=1;draw();dtoast(root,t('پرداخت موفق · رسید برای حسابداری مدرسه ثبت شد','Payment successful · receipt posted to accounting'))}};
+}
+
+/* ============ 3. Azin dealer panel ============ */
+function dAzinPanel(root,pv){
+  const prods=[['A-120',['قاب عکس کلاسیک ۳۰×۴۰','Classic frame 30×40'],185000],['K-310',['کتیبه پرده مدل آرین','Curtain cornice “Arian”'],640000],['M-55',['قاب آینه مدل ونیز','Mirror frame “Venice”'],420000],['Q-80',['قرنیز PVC سفید','White PVC moulding'],95000]];
+  const steps=[['ثبت','Placed'],['تأیید','Approved'],['انبار','Picking'],['ارسال','Shipped']];
+  let orders=[{id:3318,p:1,q:40,s:3},{id:3319,p:0,q:120,s:1}],next=3320;
+  function draw(){const open=orders.filter(o=>o.s<3).length,tot=orders.reduce((a,o)=>a+prods[o.p][2]*o.q,0);
+    root.innerHTML=`<div class="dm" style="--c:#9C5B2E;--cl:#F5E8DC"><div class="top"><span class="lg">${t('آ','A')}</span><div><b>${t('پنل نمایندگی‌ها · آذین پلاست','Dealer portal · Azin Plast')}</b><div class="mu">${t('نمایندگی شیراز · کد ۲۷','Shiraz dealer · #27')}</div></div><span class="sp"></span><span class="bd ok">${t('اعتبار باقی‌مانده: ۸۵ میلیون','Credit left: 85M')}</span></div>
+    <div class="body"><div class="kpis" style="grid-template-columns:repeat(3,1fr)"><div class="kpi"><small>${t('سفارش‌های باز','Open orders')}</small><b>${N(open)}</b></div><div class="kpi"><small>${t('ارسال‌شده','Shipped')}</small><b>${N(orders.length-open)}</b></div><div class="kpi"><small>${t('جمع خرید این ماه','Purchases this month')}</small><b style="font-size:16px">${TM(tot)}</b></div></div>
+    <div class="g2" style="grid-template-columns:1fr 1.5fr"><div class="dc"><h5>${t('ثبت سفارش جدید','New order')}</h5><div class="fld"><label>${t('محصول','Product')}</label><select id="ap">${prods.map((p,i)=>`<option value="${i}">${p[0]} · ${P(p[1])}</option>`).join('')}</select></div><div class="fld"><label>${t('تعداد','Quantity')}</label><input id="aq" type="number" min="1" value="50" class="ltr"></div><div class="mu" id="apr" style="font-size:12px;margin-bottom:8px"></div><button class="btn" data-a="add" style="width:100%">${t('ثبت سفارش','Place order')}</button></div>
+    <div class="dc"><h5>${t('سفارش‌های من','My orders')}</h5>${orders.slice().reverse().map(o=>`<div class="row fade" style="padding:8px 0;border-bottom:1px solid var(--ln);flex-wrap:nowrap"><span class="mono mu" style="font-size:11.5px">#${o.id}</span><div style="flex:1;min-width:0"><div style="font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${P(prods[o.p][1])} × ${N(o.q)}</div><div class="stepper">${steps.map((s,i)=>`<i class="${i<=o.s?'on':''}"></i>`).join('')}<span class="mu" style="font-size:11px;margin-inline-start:6px">${P(steps[o.s])}</span></div></div>${o.s<3?`<button class="btn sm gh" data-n="${o.id}" title="${t('شبیه‌سازی اقدام مدیر','Simulate admin action')}">${t('مرحله بعد','Advance')}</button>`:`<span class="bd ok">✓</span>`}</div>`).join('')}<p class="mu" style="font-size:11.5px;margin-top:8px">${t('دکمه «مرحله بعد» کاری را که مدیر و انباردار در پنل خودشان انجام می‌دهند شبیه‌سازی می‌کند.','“Advance” simulates what admin and warehouse staff do in their own panels.')}</p></div></div></div></div>`;
+    const upd=()=>{const p=prods[+root.querySelector('#ap').value],q=+toEn(root.querySelector('#aq').value)||0;root.querySelector('#apr').textContent=t('مبلغ: ','Total: ')+TM(p[2]*q)};upd();
+    if(!pv){root.querySelector('#ap').onchange=upd;root.querySelector('#aq').oninput=upd}}
+  draw();if(pv)return;
+  root.onclick=e=>{const b=e.target.closest('button');if(!b)return;
+    if(b.dataset.a==='add'){const q=+toEn(root.querySelector('#aq').value);if(!q||q<1){dtoast(root,t('تعداد را درست وارد کنید','Enter a valid quantity'));return}orders.push({id:next++,p:+root.querySelector('#ap').value,q,s:0});draw();dtoast(root,t('سفارش ثبت شد و برای مدیر فروش ارسال شد','Order placed and sent to sales manager'))}
+    if(b.dataset.n){const o=orders.find(x=>x.id==b.dataset.n);o.s++;draw()}};
+}
+
+/* ============ 4. Azin catalog site ============ */
+function dAzinSite(root,pv){
+  const cats=[['all',['همه','All']],['f',['قاب عکس','Photo frames']],['k',['کتیبه پرده','Cornices']],['m',['قاب آینه','Mirror frames']]];
+  const items=[['f',['قاب کلاسیک طلایی','Classic gold frame'],'A-120','#C9A54C'],['f',['قاب مینیمال مشکی','Minimal black frame'],'A-205','#3A3A3A'],['k',['کتیبه آرین','Arian cornice'],'K-310','#B98C5A'],['k',['کتیبه سلطنتی','Royal cornice'],'K-402','#8A5A3C'],['m',['آینه ونیز','Venice mirror'],'M-55','#9DB4C0'],['m',['آینه گرد مدرن','Round modern mirror'],'M-71','#A7A29A']];
+  let cat='all',q=null;
+  function draw(){const list=items.filter(i=>cat==='all'||i[0]===cat);
+    root.innerHTML=`<div class="dm" style="--c:#A0662F;--cl:#F6ECE0;--bg:#FBF8F3"><nav class="snav"><span class="lg">${t('آذین پلاست','Azin Plast')}</span><a class="on">${t('محصولات','Products')}</a><a>${t('نمایندگی‌ها','Dealers')}</a><a>${t('درباره ما','About')}</a><span class="sp"></span><button class="btn sm">${t('درخواست نمایندگی','Become a dealer')}</button></nav>
+    <div class="shero" style="--hero:linear-gradient(110deg,#F3E4D2,#FBF8F3)"><div><span class="bd c">${t('تولیدکننده از ۱۳۸۵','Manufacturer since 2006')}</span><h4>${t('قاب و کتیبه‌ای که خانه را کامل می‌کند','Frames and cornices that complete a home')}</h4><p class="mu">${t('مستقیم از کارخانه، با شبکه نمایندگی در سراسر کشور.','Direct from the factory, with dealers nationwide.')}</p></div><div class="ph" style="height:120px;background:linear-gradient(135deg,#E4CBAE,#F8EFE4)">${IC.frame}</div></div>
+    <div class="body"><div class="row" style="margin-bottom:12px"><div class="chips">${cats.map(c=>`<button class="chip ${cat===c[0]?'on':''}" data-c="${c[0]}">${P(c[1])}</button>`).join('')}</div><span class="sp"></span><span class="mu" style="font-size:12px">${N(list.length)} ${t('محصول','products')}</span></div>
+    <div class="prods">${list.map(i=>`<div class="prod fade"><div class="ph" style="color:${i[3]};background:linear-gradient(135deg,#fff,${i[3]}22)">${IC.frame}</div><div class="in"><b>${P(i[1])}</b><span class="mu mono" style="font-size:11px">${i[2]}</span><button class="btn sm gh" style="margin-top:auto" data-q="${i[2]}">${t('استعلام قیمت','Request a quote')}</button></div></div>`).join('')}</div></div>
+    ${q?`<div style="position:absolute;inset:0;background:rgba(0,0,0,.35);display:grid;place-items:center;z-index:5"><div class="dc fade" style="width:300px"><h5>${t('استعلام قیمت','Request a quote')} <span class="mono mu" style="font-size:12px">${q}</span></h5><div class="fld"><label>${t('نام','Name')}</label><input id="qn"></div><div class="fld"><label>${t('موبایل','Mobile')}</label><input id="qm" class="ltr" inputmode="tel"></div><div class="fld"><label>${t('استان','Province')}</label><select id="qp"><option>${t('یزد','Yazd')}</option><option>${t('تهران','Tehran')}</option><option>${t('فارس','Fars')}</option><option>${t('اصفهان','Isfahan')}</option></select></div><div class="row"><button class="btn" data-a="send">${t('ارسال','Send')}</button><button class="btn gh" data-a="close">${t('انصراف','Cancel')}</button></div></div></div>`:''}</div>`}
+  draw();if(pv)return;
+  root.onclick=e=>{const b=e.target.closest('button');if(!b)return;
+    if(b.dataset.c){cat=b.dataset.c;draw()}
+    if(b.dataset.q){q=b.dataset.q;draw();root.querySelector('#qn').focus()}
+    if(b.dataset.a==='close'){q=null;draw()}
+    if(b.dataset.a==='send'){if(!root.querySelector('#qn').value.trim()||toEn(root.querySelector('#qm').value).replace(/\D/g,'').length<10){dtoast(root,t('نام و موبایل را کامل وارد کنید','Please enter name and mobile'));return}const pr=root.querySelector('#qp').selectedOptions[0].text;q=null;draw();dtoast(root,t(`ثبت شد؛ نماینده ${pr} با شما تماس می‌گیرد`,`Sent; the ${pr} dealer will call you`))}};
+}
+
+/* ============ 5. BOM & CRM ============ */
+function dBom(root,pv){
+  let tab='bom',prod=0,cnt=10;
+  const P0=[{n:['پمپ سانتریفیوژ P-200','Centrifugal pump P-200'],t:[[['پوسته چدنی','Cast-iron housing'],1,[[['چدن خاکستری (کیلو)','Grey iron (kg)'],14]]],[['پروانه','Impeller'],1,[[['برنج (کیلو)','Brass (kg)'],2.5]]],[['الکتروموتور ۵.۵ کیلووات','5.5 kW motor'],1,[]],[['پیچ و مهره M10','M10 bolts'],12,[]],[['کاسه‌نمد','Mechanical seal'],2,[]]]},
+           {n:['تابلو برق TB-12','Control panel TB-12'],t:[[['بدنه فلزی','Steel enclosure'],1,[[['ورق ۱.۵ (برگ)','1.5mm sheet'],1]]],[['کنتاکتور ۳۲ آمپر','32A contactor'],3,[]],[['رله حرارتی','Thermal relay'],3,[]],[['سیم ۲.۵ (متر)','2.5mm wire (m)'],40,[]]]}];
+  const stock={'چدن خاکستری (کیلو)':90,'برنج (کیلو)':40,'الکتروموتور ۵.۵ کیلووات':6,'پیچ و مهره M10':300,'کاسه‌نمد':30,'ورق ۱.۵ (برگ)':20,'کنتاکتور ۳۲ آمپر':25,'رله حرارتی':40,'سیم ۲.۵ (متر)':300};
+  const cols=[['سرنخ','Lead'],['مذاکره','Negotiation'],['پیش‌فاکتور','Quote sent'],['قرارداد','Won']];
+  let deals=[[['ریخته‌گری البرز','Alborz Foundry'],0,420],[['آب منطقه‌ای یزد','Yazd Water Co.'],1,1250],[['صنایع کاشی میبد','Meybod Tiles'],2,860],[['پتروشیمی کویر','Kavir Petrochem'],0,2100],[['نساجی بافت','Baft Textiles'],3,540]];
+  function leaves(){const out=[];P0[prod].t.forEach(c=>{if(c[2].length)c[2].forEach(r=>out.push([r[0],r[1]*c[1]]));else out.push([c[0],c[1]])});return out}
+  function body(){
+    if(tab==='bom'){const p=P0[prod];return `<div class="g2"><div class="dc"><div class="row" style="margin-bottom:8px"><select id="bp" style="width:auto">${P0.map((x,i)=>`<option value="${i}" ${i===prod?'selected':''}>${P(x.n)}</option>`).join('')}</select></div><div class="tree2"><div class="nd" style="background:var(--cl);border-color:var(--c)"><b>${P(p.n)}</b></div><div class="kids">${p.t.map(c=>`<div class="nd"><span>${P(c[0])}</span><span class="sp"></span><span class="bd">× ${N(c[1])}</span></div>${c[2].length?`<div class="kids">${c[2].map(r=>`<div class="nd" style="font-size:12px"><span class="mu">${P(r[0])}</span><span class="sp"></span><span>${N(r[1])}</span></div>`).join('')}</div>`:''}`).join('')}</div></div></div>
+      <div class="dc"><h5>${t('برنامه‌ریزی مواد','Material planning')}</h5><div class="fld"><label>${t('تعداد تولید','Production qty')}</label><input id="bc" type="number" min="1" value="${cnt}" class="ltr"></div><table><tr><th>${t('ماده/قطعه','Material')}</th><th>${t('نیاز','Need')}</th><th>${t('انبار','Stock')}</th></tr>${leaves().map(l=>{const need=l[1]*cnt,s=stock[l[0][0]]??0;return `<tr class="${need>s?'hl':''}"><td style="font-size:12px">${P(l[0])}</td><td>${N(+need.toFixed(1))}</td><td>${need>s?`<span class="bd er">${t('کسری','Short')} ${N(+(need-s).toFixed(1))}</span>`:`<span class="bd ok">${N(s)}</span>`}</td></tr>`}).join('')}</table></div></div>`}
+    return `<div class="kan">${cols.map((c,ci)=>`<div class="col"><div class="row" style="font-size:12px;font-weight:700"><span>${P(c)}</span><span class="sp"></span><span class="mu">${N(deals.filter(d=>d[1]===ci).length)}</span></div>${deals.map((d,di)=>d[1]===ci?`<div class="it fade"><b style="font-size:12px">${P(d[0])}</b><div class="row"><span class="mu" style="font-size:11px">${N(d[2])} ${t('م.ت','M')}</span><span class="sp"></span>${ci<3?`<button class="btn sm gh" style="padding:1px 8px" data-m="${di}" aria-label="${t('مرحله بعد','next')}">${t('←','→')}</button>`:'✓'}</div></div>`:'').join('')}</div>`).join('')}</div><p class="mu" style="font-size:12px;margin-top:10px">${t('برای هر مشتری صنعتی، پیگیری‌ها و یادآورها ثبت می‌شود و پیش‌فاکتور مستقیم از روی BOM محاسبه می‌شود.','Each industrial client has follow-ups and reminders; quotes are priced straight from the BOM.')}</p>`;
+  }
+  function draw(){root.innerHTML=`<div class="dm" style="--c:#3E5C9A;--cl:#E3EAF7"><div class="top"><span class="lg">B</span><b>${t('سامانه BOM و CRM','BOM & CRM system')}</b><span class="sp"></span><div class="chips"><button class="chip ${tab==='bom'?'on':''}" data-t="bom">${t('ساختار محصول','Bill of materials')}</button><button class="chip ${tab==='crm'?'on':''}" data-t="crm">${t('قیف فروش','Sales pipeline')}</button></div></div><div class="body fade">${body()}</div></div>`;
+    if(!pv&&tab==='bom'){root.querySelector('#bp').onchange=e=>{prod=+e.target.value;draw()};const bc=root.querySelector('#bc');bc.onchange=()=>{cnt=Math.max(1,+toEn(bc.value)||1);draw()}}}
+  draw();if(pv)return;
+  root.onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.t){tab=b.dataset.t;draw()}if(b.dataset.m){deals[+b.dataset.m][1]++;draw()}};
+}
+
+/* ============ 6. Ticket system ============ */
+function dTicket(root,pv){
+  const tickets=[[['خطا در صدور فاکتور','Invoice export error'],'in',['در حال بررسی','In progress']],[['افزودن کاربر جدید','Add a new user'],'ok',['بسته شد','Closed']],[['کندی گزارش فروش','Slow sales report'],'wa',['منتظر پاسخ','Awaiting reply']]];
+  let msgs=[{me:0,tx:t('سلام، تیکت شما دریافت شد. لطفاً شماره فاکتور را بفرستید.','Hi, we received your ticket. Please send the invoice number.'),tm:'10:12',s:2},{me:1,tx:t('فاکتور شماره ۱۰۴۲، موقع چاپ خطا می‌دهد.','Invoice #1042 throws an error when printing.'),tm:'10:14',s:2}];
+  const replies=[t('بررسی کردیم؛ قالب چاپ به‌روزرسانی شد. لطفاً دوباره امتحان کنید.','Checked — the print template was updated. Please try again.'),t('ممنون از اطلاع‌رسانی. موضوع به تیم فنی ارجاع شد و تا یک ساعت دیگر نتیجه را اعلام می‌کنیم.','Thanks! It’s been escalated to the tech team; we’ll update you within an hour.'),t('حل شد ✅ اگر مشکل دیگری بود همین‌جا بنویسید.','Fixed ✅ If anything else comes up, just write here.')];
+  let ri=0,typing=false;
+  const tk=s=>`<span class="tick ${s===2?'seen':''}">${s===0?'✓':'✓✓'}</span>`;
+  function draw(){const oi=root.querySelector('#ti'),ov=oi?oi.value:'',of=oi&&document.activeElement===oi;root.innerHTML=`<div class="dm" style="--c:#2C6BD8;--cl:#E2ECFB"><div class="top"><span class="lg">${t('ن','N')}</span><div><b>${t('پشتیبانی نفیس گستر','Nafis Gostar Support')}</b><div class="mu">${t('پنل مشتری','Customer panel')}</div></div><span class="sp"></span><button class="btn sm">${t('+ تیکت جدید','+ New ticket')}</button></div>
+    <div class="lay" style="grid-template-columns:220px 1fr;min-height:0"><div style="background:#fff;border-inline-end:1px solid var(--ln);padding:10px" class="hide-m">${tickets.map((x,i)=>`<div style="padding:10px;border-radius:10px;margin-bottom:6px;${i===0?'background:var(--cl)':''}"><b style="font-size:12.5px;display:block">${P(x[0])}</b><span class="bd ${x[1]}" style="margin-top:4px">${P(x[2])}</span></div>`).join('')}</div>
+    <div style="display:flex;flex-direction:column;min-width:0"><div class="row" style="padding:10px 14px;background:#fff;border-bottom:1px solid var(--ln)"><b style="font-size:13px">#2187 · ${P(tickets[0][0])}</b><span class="sp"></span><span class="mu" style="font-size:11.5px">${t('کارشناس: خانم صدری','Agent: Ms. Sadri')}</span></div>
+    <div class="chat" id="tc">${msgs.map(m=>`<div class="msg ${m.me?'me':'ot'}">${esc(m.tx)}<div class="mt"><span class="ltr">${m.tm}</span>${m.me?tk(m.s):''}</div></div>`).join('')}${typing?'<div class="typing"><i></i><i></i><i></i></div>':''}</div>
+    <form class="cin" id="tf"><input id="ti" placeholder="${t('پیام خود را بنویسید…','Type your message…')}" autocomplete="off"><button class="btn" aria-label="${t('ارسال','Send')}">${IC.send}</button></form></div></div></div>`;
+    const c=root.querySelector('#tc');c.scrollTop=c.scrollHeight;const ni=root.querySelector('#ti');ni.value=ov;if(of)ni.focus();
+    if(!pv)root.querySelector('#tf').onsubmit=e=>{e.preventDefault();const i=root.querySelector('#ti'),v=i.value.trim();if(!v)return;const m={me:1,tx:v,tm:nowT(),s:0};msgs.push(m);i.value='';draw();root.querySelector('#ti').focus();
+      setTimeout(()=>{m.s=1;draw()},700);setTimeout(()=>{m.s=2;typing=true;draw()},1500);setTimeout(()=>{typing=false;msgs.push({me:0,tx:replies[ri++%replies.length],tm:nowT()});draw()},3200)};
+  }
+  draw();
+}
+
+/* ============ 7. SMS listener ============ */
+function dSms(root,pv){
+  const texts=[['کد تأیید شما: ۴۸۲۱۹','Your code: 48219'],['سفارش ۳۳۱۸ ارسال شد','Order 3318 shipped'],['یادآوری قسط آذر','Installment reminder'],['به باشگاه مشتریان خوش آمدید','Welcome to our club'],['فاکتور شما صادر شد','Your invoice is ready'],['تخفیف ویژه آخر هفته','Weekend offer']];
+  let q=[[1043,'0912***4521',0,'',0],[1044,'0935***1108',1,'esb',0],[1045,'0913***7730',2,'',0],[1046,'0917***2264',3,'esb',0],[1047,'0903***9915',4,'',0],[1048,'0919***3302',5,'',0]];
+  let log=[['d','$ python message_sender.py --config config.json'],['b','[listener] polling bot_queue every 2s …']],running=false,tok=false,nid=1049;
+  const sts=[['در صف','Queued',''],['در حال ارسال','Sending','in'],['ارسال شد','Sent','ok'],['تلاش مجدد','Retrying','wa']];
+  function draw(){root.innerHTML=`<div class="dm" style="--c:#1F8A6A;--cl:#DDF3EC"><div class="top"><span class="lg">✉</span><div><b>${t('سرویس ارسال خودکار پیامک','Automated SMS service')}</b><div class="mu mono" style="font-size:11px">message_sender.py · bot_queue</div></div><span class="sp"></span><button class="btn sm gh" data-a="add">${t('+ پیامک تست','+ Test SMS')}</button><button class="btn sm" data-a="run" ${running?'disabled':''}>${running?t('در حال اجرا…','Running…'):t('▶ اجرای سرویس','▶ Run listener')}</button></div>
+    <div class="body g2" style="grid-template-columns:1.25fr 1fr"><div class="dc tw"><h6>${t('صف ارسال (جدول bot_queue)','Send queue (bot_queue table)')}</h6><table><tr><th>id</th><th>${t('موبایل','Mobile')}</th><th class="hide-m">${t('متن','Text')}</th><th>${t('پنل','Panel')}</th><th>${t('وضعیت','Status')}</th></tr>${q.map(r=>`<tr><td class="mono">${r[0]}</td><td class="mono" style="font-size:11.5px">${r[1]}</td><td style="font-size:12px" class="hide-m">${P(texts[r[2]])}</td><td>${r[3]?'<span class="bd in">ESB</span>':`<span class="bd">tsms</span>`}</td><td><span class="bd ${sts[r[4]][2]}">${P(sts[r[4]])}</span></td></tr>`).join('')}</table><p class="mu" style="font-size:11.5px;margin-top:8px">${t('اگر ستون «پنل» خالی باشد از tsms ارسال می‌شود؛ اگر مقدار داشته باشد از درگاه ESB با احراز هویت OAuth.','Empty “panel” → sent via tsms; otherwise via the ESB gateway with OAuth.')}</p></div>
+    <div class="term" id="lg" style="height:330px">${log.map(l=>`<div class="${l[0]}">${esc(l[1])}</div>`).join('')}</div></div></div>`;const lg=root.querySelector('#lg');lg.scrollTop=lg.scrollHeight}
+  const ts=()=>new Date().toTimeString().slice(0,8);
+  function step(){const r=q.find(x=>x[4]===0);if(!r){log.push(['b',`[${ts()}] queue empty — waiting …`]);running=false;draw();return}
+    r[4]=1;if(r[3]&&!tok){log.push(['y',`[${ts()}] ESB: requesting OAuth token …`]);draw();setTimeout(()=>{tok=true;log.push(['g',`[${ts()}] ESB: token ok (expires 3600s)`]);go(r)},700)}else go(r)}
+  function go(r){draw();const fail=r[0]===1045&&r[4]!==3;setTimeout(()=>{if(fail){r[4]=3;log.push(['r',`[${ts()}] id=${r[0]} tsms → timeout, retry 1/3`]);draw();setTimeout(()=>{r[4]=1;go2(r)},700)}else go2(r)},550)}
+  function go2(r){r[4]=2;log.push(['g',`[${ts()}] id=${r[0]} ${r[3]?'esb/PeerToPeer':'tsms'} → 200 OK`]);draw();setTimeout(step,350)}
+  draw();if(pv)return;
+  root.onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.a==='run'&&!running){running=true;step()}
+    if(b.dataset.a==='add'){q.push([nid++,'0912***'+String(1000+Math.floor(Math.random()*9000)),Math.floor(Math.random()*6),Math.random()<.4?'esb':'',0]);draw();if(!running){running=true;step()}}};
+}
+
+/* ============ 8. Elgha Electronic ============ */
+function dElgha(root,pv){
+  let tab='prod',logged=false,req=null;
+  const prods=[[['کوره القایی ۲۵۰ کیلوگرمی','250 kg induction furnace'],'250 kW · 500 Hz'],[['کوره القایی ۵۰۰ کیلوگرمی','500 kg induction furnace'],'500 kW · 1 kHz'],[['کوره القایی ۱ تنی','1-ton induction furnace'],'800 kW · 1 kHz'],[['قطعات یدکی و تعمیرات','Spare parts & repair'],'IGBT · Capacitor · Coil']];
+  const tl=[[['طراحی و قرارداد','Design & contract'],1],[['ساخت بدنه و کویل','Body & coil fabrication'],1],[['تست کارخانه','Factory test'],1],[['ارسال و نصب','Shipping & install'],0],[['راه‌اندازی و آموزش','Commissioning & training'],0]];
+  function body(){
+    if(tab==='prod')return `<div class="prods">${prods.map((p,i)=>`<div class="prod fade"><div class="ph" style="height:80px;background:linear-gradient(135deg,#FDE9D6,#fff)"><svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 40h24M16 40V18h16v22M14 18h20l-3-8H17z"/><path d="M21 28c0-3 3-3 3-6 0 3 3 3 3 6a3 3 0 0 1-6 0z" fill="currentColor" opacity=".25"/></svg></div><div class="in"><b>${P(p[0])}</b><span class="mono mu" style="font-size:11px">${p[1]}</span><button class="btn sm gh" style="margin-top:auto" data-x="cat">${t('دانلود کاتالوگ PDF','Download catalogue')}</button></div></div>`).join('')}</div>`;
+    if(tab==='portal'){if(!logged)return `<div class="dc" style="max-width:340px;margin:10px auto"><h5>${t('ورود به پورتال مشتریان','Customer portal login')}</h5><div class="fld"><label>${t('کد پروژه','Project code')}</label><input id="ec" value="EL-2041" class="mono"></div><div class="fld"><label>${t('رمز','Password')}</label><input type="password" value="demo1234" class="ltr"></div><button class="btn" data-x="login" style="width:100%">${t('ورود','Sign in')}</button><p class="mu" style="font-size:11.5px;margin-top:8px">${t('اطلاعات نمونه از قبل وارد شده است.','Demo credentials are pre-filled.')}</p></div>`;
+      const done=tl.filter(x=>x[1]).length;return `<div class="g2"><div class="dc"><div class="row"><h5 style="margin:0">${t('پروژه EL-2041 · کوره ۵۰۰ کیلوگرمی','Project EL-2041 · 500 kg furnace')}</h5><span class="sp"></span><span class="bd c">${N(Math.round(done/tl.length*100))}${PC()}</span></div><div class="prog" style="margin:10px 0 14px"><i style="width:${done/tl.length*100}%"></i></div>${tl.map(s=>`<div class="row" style="margin:6px 0"><span style="width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:11px;background:${s[1]?'var(--c)':'#E6E7EC'};color:#fff">${s[1]?'✓':''}</span><span style="${s[1]?'':'color:var(--mu)'}">${P(s[0])}</span></div>`).join('')}</div><div class="dc"><h6>${t('تصاویر پیشرفت کار','Progress photos')}</h6><div style="display:grid;grid-template-columns:1fr 1fr;gap:6px">${[1,2,3,4].map(i=>`<div class="ph" style="height:62px;font-size:11px">${t('عکس','Photo')} ${N(i)}</div>`).join('')}</div><h6 style="margin-top:12px">${t('اسناد','Documents')}</h6><div class="mu" style="font-size:12px">📄 ${t('قرارداد.pdf','contract.pdf')}<br>📄 ${t('نقشه فونداسیون.pdf','foundation-plan.pdf')}</div></div></div>`}
+    return `<div class="dc" style="max-width:430px;margin:0 auto"><h5>${t('فرم درخواست کارکنان','Staff request form')}</h5><div class="fld"><label>${t('نوع درخواست','Request type')}</label><select id="rt"><option value="l">${t('مرخصی','Leave')}</option><option value="a">${t('مساعده','Salary advance')}</option></select></div><div class="fld"><label>${t('مقدار (روز یا مبلغ)','Amount (days or Toman)')}</label><input id="rv" value="2" class="ltr"></div><button class="btn" data-x="req">${t('ثبت درخواست','Submit')}</button>${req?`<div class="dc fade" style="margin-top:12px;background:var(--cl);border-color:transparent">${req}</div>`:''}</div>`;
+  }
+  function draw(){root.innerHTML=`<div class="dm" style="--c:#D9622B;--cl:#FCE7DA;--bg:#FAF9F7"><nav class="snav"><span class="lg">${t('القا الکترونیک','Elgha Electronic')}</span>${[['prod',t('محصولات','Products')],['portal',t('پورتال مشتریان','Customer portal')],['staff',t('کارکنان','Staff')]].map(x=>`<a class="${tab===x[0]?'on':''}" data-tab="${x[0]}" role="button" tabindex="0">${x[1]}</a>`).join('')}<span class="sp"></span><span class="mu hide-m" style="font-size:11.5px">WordPress</span></nav>${tab==='prod'?`<div class="shero" style="--hero:linear-gradient(110deg,#2A1A12,#5A2E18);color:#fff;grid-template-columns:1fr"><div><h4>${t('سازنده کوره‌های القایی ذوب فلز','Induction melting furnace manufacturer')}</h4><p style="opacity:.75">${t('طراحی، ساخت، نصب و خدمات پس از فروش','Design, build, installation and after-sales')}</p></div></div>`:''}<div class="body fade">${body()}</div></div>`}
+  draw();if(pv)return;
+  root.onclick=e=>{const a=e.target.closest('[data-tab]');if(a){tab=a.dataset.tab;draw();return}const b=e.target.closest('button');if(!b)return;
+    if(b.dataset.x==='cat')dtoast(root,t('دانلود کاتالوگ شروع شد (نمونه)','Catalogue download started (demo)'));
+    if(b.dataset.x==='login'){logged=true;draw()}
+    if(b.dataset.x==='req'){const ty=root.querySelector('#rt').value,v=esc(root.querySelector('#rv').value);req=ty==='l'?t(`✓ درخواست ${v} روز مرخصی ثبت شد و به <b>مدیر واحد</b> ایمیل شد.`,`✓ ${v}-day leave request sent to the <b>unit manager</b>.`):t(`✓ درخواست مساعده ${v} ثبت شد و به <b>مدیر مالی</b> ایمیل شد.`,`✓ Advance request of ${v} sent to the <b>finance manager</b>.`);draw()}};
+  root.onkeydown=e=>{if(e.key==='Enter'&&e.target.dataset.tab){tab=e.target.dataset.tab;draw()}};
+}
+
+/* ============ 9. PDF → structured data ============ */
+function dExtract(root,pv){
+  const raw=[t('فروشگاه لوازم خانگی ستاره — یزد، بلوار جمهوری — ۱۰٪ تخفیف نقدی، اقساط ۶ ماهه با ۲۰٪ پیش‌پرداخت','Setareh Home Appliances — Yazd — 10% cash discount, 6-month installments with 20% down'),t('رستوران سنتی ملک‌التجار... تخفیف ۱۵ درصد برای همکاران و خانواده درجه یک','Malek-o-Tojjar restaurant… 15% off for staff & immediate family'),t('آموزشگاه زبان پویش (۳ شعبه) اقساط ۴ ماه بدون کارمزد','Pouyesh language school (3 branches) 4 months, no fee'),t('موبایل تک‌تل کارمزد 9/1 و 5/4 درصد (؟)','TakTel Mobile fee 9/1 and 5/4 percent (?)'),t('باشگاه ورزشی آرمان — خاتم — [تصویر اسکن‌شده]','Arman gym — Khatam — [scanned image]')];
+  const rows=[[t('لوازم خانگی ستاره','Setareh Appliances'),t('لوازم خانگی','Appliances'),t('یزد','Yazd'),10,6,0],[t('رستوران ملک‌التجار','Malek-o-Tojjar'),t('رستوران','Restaurant'),t('یزد','Yazd'),15,0,0],[t('آموزشگاه زبان پویش','Pouyesh Language'),t('آموزشی','Education'),t('یزد','Yazd'),0,4,0],[t('موبایل تک‌تل','TakTel Mobile'),t('موبایل','Mobile'),t('یزد','Yazd'),null,null,1],[t('باشگاه آرمان','Arman Gym'),t('ورزشی','Sports'),t('خاتم','Khatam'),20,3,1]];
+  let shown=pv?rows.length:0,busy=false;
+  function draw(){root.innerHTML=`<div class="dm" style="--c:#7A4FC4;--cl:#EEE6FA"><div class="top"><span class="lg">⇄</span><div><b>${t('تبدیل سند به داده ساخت‌یافته','Document → structured data')}</b><div class="mu">${t('قراردادهای رفاهی · ۶۶ صفحه PDF','Welfare contracts · 66-page PDF')}</div></div><span class="sp"></span><button class="btn sm" data-a="go" ${busy?'disabled':''}>${shown?t('اجرای دوباره','Run again'):t('▶ استخراج','▶ Extract')}</button></div>
+    <div class="body g2" style="grid-template-columns:.9fr 1.3fr"><div class="dc"><h6>${t('متن خام سند','Raw document text')}</h6>${raw.map((r,i)=>`<p style="font-size:12px;padding:7px 9px;border-radius:8px;margin:0 0 6px;background:${i<shown?'#F3EEFB':'#F6F6F8'};transition:.3s">${r}</p>`).join('')}</div>
+    <div class="dc tw"><div class="row" style="margin-bottom:6px"><h6 style="margin:0">${t('جدول خروجی (آماده ورود به SQL)','Output table (SQL-ready)')}</h6><span class="sp"></span><span class="bd c">${N(shown)} / ${N(122)}</span></div><table><tr><th>${t('مرکز','Center')}</th><th>${t('نوع','Type')}</th><th>${t('شهر','City')}</th><th>${t('تخفیف٪','Disc%')}</th><th>${t('اقساط','Months')}</th><th></th></tr>${rows.slice(0,shown).map(r=>`<tr class="fade ${r[5]?'hl':''}"><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]==null?'—':N(r[3])}</td><td>${r[4]==null?'—':r[4]?N(r[4]):'—'}</td><td>${r[5]?`<span class="bd wa">${t('بازبینی','Review')}</span>`:''}</td></tr>`).join('')||`<tr><td colspan="6" class="empty">${t('روی «استخراج» بزنید','Press “Extract”')}</td></tr>`}</table>${shown===rows.length?`<p class="mu fade" style="font-size:11.5px;margin-top:8px">${t('ردیف‌های زرد در سند اصلی مبهم بودند (عدد نامفهوم یا صفحه اسکن‌شده) و برای بازبینی انسانی علامت خوردند.','Yellow rows were ambiguous in the source (unclear figures or scanned pages) and were flagged for human review.')}</p>`:''}</div></div></div>`}
+  draw();if(pv)return;
+  root.onclick=e=>{const b=e.target.closest('button');if(!b||b.dataset.a!=='go'||busy)return;busy=true;shown=0;draw();const tick=()=>{shown++;draw();if(shown<rows.length)setTimeout(tick,450);else{busy=false;draw()}};setTimeout(tick,400)};
+}
+
+/* ============ 10. Payroll Excel import ============ */
+function dPayroll(root,pv){
+  const map=[['کد پرسنلی','personnel_code'],['نام و نام خانوادگی','full_name'],['دستمزد ماهیانه','monthly_wage'],['حق مسکن','housing_allowance'],['کمک هزینه خواربار','grocery_allowance'],['اضافه کاری','overtime_pay'],['بیمه سهم کارگر','insurance_share'],['مالیات','income_tax'],['خالص پرداختی','net_pay']];
+  const rows=[[10231,t('علی محمدی','Ali Mohammadi'),104,9,22,18],[10232,t('فاطمه نوری','Fatemeh Nouri'),98,9,22,6],[10233,t('مهدی صالحی','Mahdi Salehi'),121,9,22,25],[10234,t('سارا امینی','Sara Amini'),96,9,22,0]];
+  let st=pv?2:0,pct=0;
+  function body(){
+    if(st===0)return `<div class="drop" data-a="pick" role="button" tabindex="0"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" style="margin:0 auto 8px;color:var(--c)"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M9 13l2 2 4-4"/></svg><b>${t('فایل اکسل فیش حقوقی را اینجا رها کنید','Drop the payroll Excel file here')}</b><div class="mu" style="font-size:12px">${t('یا برای استفاده از فایل نمونه کلیک کنید','or click to use the sample file')}</div></div>`;
+    if(st===1)return `<div class="dc tw"><div class="row"><h6 style="margin:0">${t('تبدیل خودکار ستون‌ها','Automatic column mapping')}</h6><span class="sp"></span><span class="bd ok">${N(9)}/${N(9)} ${t('ستون شناسایی شد','columns matched')}</span></div><table style="margin-top:6px"><tr><th>${t('ستون فایل','File column')}</th><th></th><th>${t('ستون جدول','Table column')}</th></tr>${map.map(m=>`<tr><td>${m[0]}</td><td class="mu">${t('←','→')}</td><td class="mono" style="color:var(--c)">${m[1]}</td></tr>`).join('')}</table><button class="btn" data-a="next" style="margin-top:10px">${t('پیش‌نمایش داده‌ها','Preview data')}</button></div>`;
+    if(st===2)return `<div class="dc tw"><h6>${t('پیش‌نمایش (۴ از ۴۸ ردیف)','Preview (4 of 48 rows)')}</h6><table><tr><th class="mono">personnel_code</th><th class="mono">full_name</th><th class="mono">monthly_wage</th><th class="mono">overtime_pay</th><th class="mono">net_pay</th></tr>${rows.map(r=>`<tr><td class="mono">${r[0]}</td><td>${r[1]}</td><td>${N(r[2]*1e6)}</td><td>${N(r[5]*1e6)}</td><td><b>${N((r[2]+r[3]+r[4]+r[5])*0.88e6)}</b></td></tr>`).join('')}</table><div class="row" style="margin-top:10px"><button class="btn" data-a="ins">${t('ثبت در پایگاه داده','Insert into database')}</button><span class="mu" style="font-size:11.5px">${t('کد پرسنلی تکراری به‌روزرسانی می‌شود، نه تکرار.','Existing personnel codes are updated, not duplicated.')}</span></div></div>`;
+    if(st===3)return `<div class="dc"><h6>${t('در حال ثبت…','Inserting…')}</h6><div class="prog"><i style="width:${pct}%"></i></div><div class="mu mono" style="font-size:11.5px;margin-top:6px">EXEC payroll_excel_import @rows = ${Math.round(pct*.48)}/48</div></div>`;
+    return `<div class="dc fade" style="text-align:center;padding:30px"><div style="font-size:34px">✅</div><h5>${t('۴۸ فیش با موفقیت ثبت شد','48 payslips imported successfully')}</h5><p class="mu">${t('۴۶ ردیف جدید · ۲ ردیف به‌روزرسانی · ۰ خطا','46 new · 2 updated · 0 errors')}</p><button class="btn gh" data-a="reset">${t('فایل دیگر','Another file')}</button></div>`;
+  }
+  function draw(){const lbl=[t('بارگذاری','Upload'),t('تطبیق ستون‌ها','Map columns'),t('پیش‌نمایش','Preview'),t('ثبت','Import')];
+    root.innerHTML=`<div class="dm" style="--c:#0F7C8C;--cl:#DDF1F3"><div class="top"><span class="lg">XL</span><div><b>${t('ورود فیش حقوقی از اکسل','Payroll import from Excel')}</b><div class="mu mono" style="font-size:11px">${st>0?t('فیش_آذر_۱۴۰۵.xlsx','payslips_dec.xlsx'):''}</div></div></div><div class="body"><div class="row" style="margin-bottom:14px">${lbl.map((l,i)=>`<span class="bd ${i<Math.min(st,3)?'ok':i===Math.min(st,3)?'c':''}">${N(i+1)}. ${l}</span>`).join('')}</div><div class="fade">${body()}</div></div></div>`}
+  draw();if(pv)return;
+  const act=a=>{if(a==='pick'){st=1;draw()}if(a==='next'){st=2;draw()}if(a==='reset'){st=0;draw()}if(a==='ins'){st=3;pct=0;draw();const iv=setInterval(()=>{pct+=12;if(pct>=100){clearInterval(iv);st=4}draw()},180)}};
+  root.onclick=e=>{const b=e.target.closest('[data-a]');if(b)act(b.dataset.a)};
+  root.onkeydown=e=>{if(e.key==='Enter'&&e.target.dataset.a)act(e.target.dataset.a)};
+}
+
+/* ============ 11. Guard roster ============ */
+function dGuard(root,pv){
+  let names=t('رضایی\nکاظمی\nحسینی\nاحمدی\nموسوی\nجعفری\nرحیمی\nصادقی\nنوری','Rezaei\nKazemi\nHosseini\nAhmadi\nMousavi\nJafari\nRahimi\nSadeghi\nNouri');
+  let posts=t('درب اصلی\nبرجک شمالی\nپارکینگ','Main gate\nNorth tower\nParking');
+  const shifts=['00–06','06–12','12–18','18–24'];let rest=true,day=0,res=null,seed=1;
+  function rnd(){seed=(seed*9301+49297)%233280;return seed/233280}
+  function gen(){const ns=names.split('\n').map(s=>s.trim()).filter(Boolean),ps=posts.split('\n').map(s=>s.trim()).filter(Boolean);if(ns.length<ps.length)return {err:t('تعداد افراد از تعداد پست‌ها کمتر است.','Fewer people than posts.')};
+    const cnt=Object.fromEntries(ns.map(n=>[n,0]));const days=[];let prev=[];
+    for(let d=0;d<3;d++){const tbl=[];for(let s=0;s<4;s++){const used=[],row=[];for(let p=0;p<ps.length;p++){let c=ns.filter(n=>!used.includes(n)&&!(rest&&prev.includes(n)));if(!c.length)c=ns.filter(n=>!used.includes(n));c.sort((a,b)=>cnt[a]-cnt[b]||rnd()-.5);const pick=c[0];used.push(pick);cnt[pick]++;row.push(pick)}tbl.push(row);prev=used}days.push(tbl)}
+    return {ps,days,cnt}}
+  function draw(){root.innerHTML=`<div class="dm" style="--c:#4B6B2F;--cl:#E8F0DD"><div class="top"><span class="lg">${t('پ','G')}</span><b>${t('برنامه خودکار پست نگهبانی','Automatic guard roster')}</b></div><div class="body g2" style="grid-template-columns:200px 1fr"><div class="dc"><div class="fld"><label>${t('افراد (هر خط یک نفر)','People (one per line)')}</label><textarea id="gn" rows="6">${esc(names)}</textarea></div><div class="fld"><label>${t('پست‌ها','Posts')}</label><textarea id="gp" rows="3">${esc(posts)}</textarea></div><label style="display:flex;gap:6px;align-items:center;color:var(--tx)"><input type="checkbox" id="gr" ${rest?'checked':''} style="width:auto"> ${t('استراحت بین دو نوبت','Rest between shifts')}</label><button class="btn" data-a="gen" style="width:100%;margin-top:10px">${t('چیدن جدول','Generate')}</button></div>
+    <div class="dc tw">${!res?`<div class="empty">${t('افراد و پست‌ها را وارد کنید و «چیدن جدول» را بزنید.','Enter people and posts, then press Generate.')}</div>`:res.err?`<div class="empty" style="color:#B33A2B">${res.err}</div>`:`<div class="row" style="margin-bottom:8px"><div class="chips">${[0,1,2].map(d=>`<button class="chip ${day===d?'on':''}" data-d="${d}">${t('روز','Day')} ${N(d+1)}</button>`).join('')}</div><span class="sp"></span><button class="btn sm gh" data-a="gen">${t('↻ چیدمان دیگر','↻ Reshuffle')}</button></div><table class="rost"><tr><th>${t('شیفت','Shift')}</th>${res.ps.map(p=>`<th>${esc(p)}</th>`).join('')}</tr>${res.days[day].map((r,i)=>`<tr><td class="mono mu">${shifts[i]}</td>${r.map(n=>`<td class="n">${esc(n)}</td>`).join('')}</tr>`).join('')}</table><h6 style="margin-top:12px">${t('تعداد نوبت هر نفر در ۳ روز','Shifts per person over 3 days')}</h6><div class="chips">${Object.entries(res.cnt).map(([n,c])=>`<span class="bd c">${esc(n)}: ${N(c)}</span>`).join('')}</div>`}</div></div></div>`}
+  res=gen();draw();if(pv)return;
+  root.onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.a==='gen'){names=root.querySelector('#gn').value;posts=root.querySelector('#gp').value;rest=root.querySelector('#gr').checked;seed=Math.floor(Math.random()*9999);res=gen();day=0;draw()}if(b.dataset.d){day=+b.dataset.d;names=root.querySelector('#gn').value;posts=root.querySelector('#gp').value;draw()}};
+}
+
+/* ============ 12. Quick sale ============ */
+function dSale(root,pv){
+  const mem=[['1001','09121234567',['مریم احمدی','Maryam Ahmadi'],['طلایی','Gold'],1240],['1002','09134567890',['حسن یزدانی','Hasan Yazdani'],['نقره‌ای','Silver'],380],['1003','09357778899',['لیلا کرمانی','Leila Kermani'],['برنزی','Bronze'],95]];
+  let cur=null,miss=false,sales=[[['حسن یزدانی','Hasan Yazdani'],850000,'09:41'],[['مریم احمدی','Maryam Ahmadi'],2400000,'09:12']];
+  if(pv)cur=mem[0];
+  function draw(){root.innerHTML=`<div class="dm" style="--c:#C2410C;--cl:#FDE8DC"><div class="top"><span class="lg">⚡</span><b>${t('ثبت فروش سریع · باشگاه مشتریان','Quick sale · Loyalty club')}</b><span class="sp"></span><span class="mu" style="font-size:12px">${t('فروشنده: صندوق ۲','Cashier: Till 2')}</span></div>
+    <div class="body g2"><div class="dc"><div class="fld"><label>${t('کد عضویت یا موبایل','Member code or mobile')}</label><form class="row" id="sf" style="flex-wrap:nowrap"><input id="sq" class="ltr" placeholder="1001 / 0912…" autocomplete="off"><button class="btn">${t('جستجو','Find')}</button></form><div class="mu" style="font-size:11.5px;margin-top:4px">${t('نمونه: 1001، 1002، 09357778899','Try: 1001, 1002, 09357778899')}</div></div>
+    ${cur?`<div class="dc fade row" style="background:var(--cl);border-color:transparent;margin-bottom:10px;flex-wrap:nowrap"><span class="av" style="background:#fff">${P(cur[2])[0]}</span><div><b>${P(cur[2])}</b><div class="mu" style="font-size:12px">${t('سطح','Tier')} ${P(cur[3])} · ${N(cur[4])} ${t('امتیاز','pts')}</div></div></div><div class="fld"><label>${t('مبلغ خرید (تومان)','Purchase amount (Toman)')}</label><input id="sa" class="ltr" inputmode="numeric" placeholder="0"></div><div class="mu" id="sh" style="font-size:12px;margin-bottom:8px"></div><button class="btn" data-a="reg" style="width:100%">${t('ثبت فروش','Register sale')}</button>`:miss?`<div class="empty" style="color:#B33A2B">${t('عضوی با این مشخصات پیدا نشد.','No member found.')}</div>`:`<div class="empty">${t('ابتدا مشتری را پیدا کنید.','Find the customer first.')}</div>`}</div>
+    <div class="dc"><h6>${t('فروش‌های امروز','Today’s sales')}</h6>${sales.map(s=>`<div class="row fade" style="padding:7px 0;border-bottom:1px solid var(--ln)"><span>${P(s[0])}</span><span class="sp"></span><b>${TM(s[1])}</b><span class="mu ltr" style="font-size:11.5px">${s[2]}</span></div>`).join('')}<p class="mu" style="font-size:11.5px;margin-top:10px">${t('ساعت ثبت در لحظه کلیک گرفته می‌شود؛ اگر صفحه مدتی باز بماند، زمان قدیمی ثبت نمی‌شود.','The timestamp is taken at click time, so an idle page never records a stale time.')}</p></div></div></div>`;
+    if(pv)return;root.querySelector('#sf').onsubmit=e=>{e.preventDefault();const v=toEn(root.querySelector('#sq').value).replace(/\D/g,'');cur=mem.find(m=>m[0]===v||m[1]===v)||null;miss=!cur;draw();if(cur)root.querySelector('#sa').focus()};
+    const sa=root.querySelector('#sa');if(sa)sa.oninput=()=>{const n=+toEn(sa.value).replace(/\D/g,'');sa.value=n?n.toLocaleString('en-US'):'';root.querySelector('#sh').textContent=n?t('امتیاز این خرید: ','Points earned: ')+N(Math.floor(n/10000)):''}}
+  draw();if(pv)return;
+  root.onclick=e=>{const b=e.target.closest('button');if(!b||b.dataset.a!=='reg')return;const n=+toEn(root.querySelector('#sa').value).replace(/\D/g,'');if(!n){dtoast(root,t('مبلغ را وارد کنید','Enter an amount'));return}cur[4]+=Math.floor(n/10000);sales.unshift([cur[2],n,nowT()]);const nm=P(cur[2]);cur=null;draw();dtoast(root,t(`فروش ${nm} ثبت شد`,`Sale for ${nm} registered`))};
+}
+
+/* ============ 13. YZ Studio ============ */
+function dYz(root,pv){
+  let code=[['<span class="hk">import</span> { index } <span class="hk">from</span> <span class="hs">\'./db\'</span>'],[''],['<span class="hc">// search the local index</span>'],['<span class="hk">export async function</span> <span class="hf">search</span>(q) {'],['  <span class="hk">const</span> db = <span class="hk">await</span> <span class="hf">index</span>()'],['  <span class="hk">return</span> db.<span class="hf">find</span>({ text: q, limit: <span class="hn">20</span> })'],['}']];
+  let chat=[{me:0,tx:t('سلام! من دستیار آفلاین YZ هستم. درباره کد سؤال کنید.','Hi! I’m the offline YZ assistant. Ask me about your code.')}],typing=false,pending=null;
+  const sugg=[[t('تابع search را بهینه کن','Optimize search()'),t('نتیجه index را کش می‌کنم تا هر بار از نو ساخته نشود:','I’ll cache the index so it isn’t rebuilt every call:'),'let db','  db ??= <span class="hk">await</span> <span class="hf">index</span>()',4],[t('برایش تست بنویس','Write a test for it'),t('یک تست ساده برای حالت خالی:','A simple test for the empty case:'),'<span class="hf">test</span>(<span class="hs">\'empty query\'</span>, <span class="hk">async</span> () =&gt;','  <span class="hf">expect</span>(<span class="hk">await</span> <span class="hf">search</span>(<span class="hs">\'\'</span>)).<span class="hf">toEqual</span>([]))',7]];
+  function draw(){root.innerHTML=`<div class="dm ide" style="--c:#F26B3A;--cl:#3a2a22"><div class="top"><span class="lg">YZ</span><b>YZ Studio</b><span class="mu mono" style="font-size:11px">my-project / src / search.js</span><span class="sp"></span><span class="bd" style="background:#1F3B2C;color:#5BE08F">● ${t('مدل محلی','Local model')}</span></div>
+    <div class="idel"><div class="tree"><p>▾ my-project</p><p style="padding-left:14px">▾ src</p><p style="padding-left:26px">api.js</p><p class="on" style="padding-left:26px">search.js</p><p style="padding-left:26px">db.js</p><p style="padding-left:14px">▸ tests</p><p style="padding-left:14px">package.json</p></div>
+    <div class="code">${code.map((l,i)=>`<span class="l ${l[1]?'new':''}"><em>${i+1}</em>${l[0]}</span>`).join('')}</div>
+    <div class="ai"><div class="chat" id="yc">${chat.map(m=>`<div class="msg ${m.me?'me':'ot'}" style="max-width:92%">${m.me?esc(m.tx):m.tx}${m.code?`<pre class="mono" style="background:#0E1015;border-radius:6px;padding:6px 8px;margin-top:6px;font-size:11px;white-space:pre-wrap;text-align:left">${m.code}</pre>`:''}${m.apply!=null&&!m.done?`<button class="btn sm" data-ap="${m.apply}" style="margin-top:6px">${t('اعمال در کد','Apply')}</button>`:''}</div>`).join('')}${typing?'<div class="typing" style="background:#222633"><i></i><i></i><i></i></div>':''}</div>
+    <div style="padding:6px 10px;display:flex;gap:6px;flex-wrap:wrap">${sugg.map((s,i)=>`<button class="chip" style="background:#1B1E26;border-color:#2b2f3c;color:#C9CDD8;font-size:11.5px" data-s="${i}">${s[0]}</button>`).join('')}</div>
+    <form class="cin" id="yf"><input id="yi" placeholder="${t('از دستیار بپرسید…','Ask the assistant…')}" autocomplete="off"><button class="btn" aria-label="send">${IC.send}</button></form></div></div><div class="sb"><span>${t('بدون اتصال به اینترنت','Offline')}</span><span class="mono">JavaScript · UTF-8 · Ln ${code.length}</span></div></div>`;
+    const c=root.querySelector('#yc');c.scrollTop=c.scrollHeight;
+    if(!pv)root.querySelector('#yf').onsubmit=e=>{e.preventDefault();const v=root.querySelector('#yi').value.trim();if(v)ask(v,v.length%2)}}
+  function ask(q,si){chat.push({me:1,tx:q});typing=true;draw();setTimeout(()=>{typing=false;const s=sugg[si];chat.push({me:0,tx:s[1],code:s[2]+'\n'+s[3],apply:si});draw()},1300)}
+  draw();if(pv)return;
+  root.onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.s!=null)ask(sugg[+b.dataset.s][0],+b.dataset.s);
+    if(b.dataset.ap!=null){const si=+b.dataset.ap,s=sugg[si];const m=chat.find(x=>x.apply===si&&!x.done);if(m)m.done=1;
+      if(si===0&&!code.some(l=>l[0].includes('??='))){code.splice(3,0,[s[2],1]);code.splice(5,1,[s[3],1])}
+      else if(si===1&&!code.some(l=>l[0].includes('test'))){code.push([''],[s[2],1],[s[3],1])}draw()}};
+}
+
+/* ============ S1. Online shop ============ */
+function dShop(root,pv){
+  const items=[[['کاسه سفالی میبد','Meybod clay bowl'],380000,'#2E6E9E'],[['بشقاب لعابی آبی','Blue glazed plate'],520000,'#3B82B8'],[['گلدان دست‌ساز','Handmade vase'],890000,'#B5622E'],[['ست چای ۶ نفره','6-piece tea set'],1650000,'#7A4E2D'],[['تُنگ فیروزه‌ای','Turquoise jug'],740000,'#1E9AA0'],[['زیرلیوانی کاشی','Tile coaster set'],210000,'#C08A2E']];
+  let cart={},step=0;
+  const total=()=>Object.entries(cart).reduce((a,[i,q])=>a+items[i][1]*q,0),count=()=>Object.values(cart).reduce((a,b)=>a+b,0);
+  function side(){if(step===2)return `<div class="fade" style="text-align:center;padding:20px 6px"><div style="font-size:32px">🎉</div><h5>${t('سفارش ثبت شد','Order placed')}</h5><p class="mu" style="font-size:12px">${t('کد رهگیری:','Tracking code:')} <b class="mono">SM-${48210+count()}</b></p><button class="btn gh sm" data-a="new">${t('خرید دوباره','Shop again')}</button></div>`;
+    if(step===1)return `<div class="fade"><h5>${t('اطلاعات ارسال','Shipping details')}</h5><div class="fld"><label>${t('نام گیرنده','Recipient')}</label><input id="sn"></div><div class="fld"><label>${t('شهر','City')}</label><select><option>${t('یزد','Yazd')}</option><option>${t('تهران','Tehran')}</option><option>${t('اصفهان','Isfahan')}</option></select></div><div class="row" style="margin:8px 0"><span class="mu">${t('مبلغ قابل پرداخت','Payable')}</span><span class="sp"></span><b>${TM(total()+80000)}</b></div><button class="btn" style="width:100%" data-a="pay">${t('پرداخت (درگاه نمونه)','Pay (demo gateway)')}</button><button class="btn gh sm" style="width:100%;margin-top:6px" data-a="back">${t('بازگشت به سبد','Back to cart')}</button></div>`;
+    const ks=Object.keys(cart);return `<h5>${t('سبد خرید','Cart')} <span class="bd c">${N(count())}</span></h5>${ks.length?ks.map(i=>`<div class="row fade" style="padding:6px 0;border-bottom:1px solid var(--ln);flex-wrap:nowrap"><span style="font-size:12.5px;flex:1">${P(items[i][0])}</span><button class="btn sm gh" style="padding:1px 8px" data-m="${i}">−</button><b>${N(cart[i])}</b><button class="btn sm gh" style="padding:1px 8px" data-p="${i}">+</button></div>`).join('')+`<div class="row" style="margin:10px 0"><span class="mu">${t('جمع','Subtotal')}</span><span class="sp"></span><b>${TM(total())}</b></div><button class="btn" style="width:100%" data-a="co">${t('ادامه خرید','Checkout')}</button>`:`<div class="empty">${t('سبد خالی است','Your cart is empty')}</div>`}`}
+  function draw(){root.innerHTML=`<div class="dm" style="--c:#1F6E8C;--cl:#DFF0F5;--bg:#FAF8F4"><nav class="snav"><span class="lg">${t('سفال‌سرای میبد','Meybod Pottery')}</span><a class="on">${t('فروشگاه','Shop')}</a><a>${t('درباره هنرمندان','Artisans')}</a><span class="sp"></span><button class="bd c" data-a="tocart" style="padding:5px 12px">🛒 ${N(count())}</button></nav>
+    <div class="body g2" style="grid-template-columns:1fr 230px"><div class="prods">${items.map((it,i)=>`<div class="prod"><div class="ph" style="color:${it[2]};background:radial-gradient(circle at 50% 60%,${it[2]}30,#fff 70%)"><svg width="42" height="42" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M10 20h28c0 10-6 18-14 18S10 30 10 20z"/><path d="M14 20c2-6 18-6 20 0"/></svg></div><div class="in"><b>${P(it[0])}</b><span style="font-size:12.5px">${TM(it[1])}</span><button class="btn sm" style="margin-top:auto" data-p="${i}">${t('افزودن به سبد','Add to cart')}</button></div></div>`).join('')}</div><div class="dc cartbox" style="align-self:start">${side()}</div></div></div>`}
+  if(pv){cart={2:1,3:1}}draw();if(pv)return;
+  root.onclick=e=>{const b=e.target.closest('button');if(!b)return;
+    if(b.dataset.p!=null){const fromGrid=!b.closest('.cartbox');cart[b.dataset.p]=(cart[b.dataset.p]||0)+1;if(step===2)step=0;draw();if(fromGrid)dtoast(root,t(`${P(items[b.dataset.p][0])} به سبد اضافه شد`,`${P(items[b.dataset.p][0])} added to cart`))}
+    if(b.dataset.a==='tocart')root.querySelector('.cartbox').scrollIntoView({behavior:'smooth',block:'center'});
+    if(b.dataset.m!=null){cart[b.dataset.m]--;if(!cart[b.dataset.m])delete cart[b.dataset.m];draw()}
+    if(b.dataset.a==='co'){step=1;draw()}if(b.dataset.a==='back'){step=0;draw()}
+    if(b.dataset.a==='pay'){if(!root.querySelector('#sn').value.trim()){dtoast(root,t('نام گیرنده را وارد کنید','Enter recipient name'));return}step=2;draw();cart={}}
+    if(b.dataset.a==='new'){step=0;draw()}};
+}
+
+/* ============ S2. Clinic booking ============ */
+function dClinic(root,pv){
+  const docs=[[['دکتر سمیرا نیک‌نام','Dr. Samira Niknam'],['ارتودنسی','Orthodontics']],[['دکتر امید فلاحی','Dr. Omid Fallahi'],['ایمپلنت','Implants']],[['دکتر نیلوفر راد','Dr. Niloufar Rad'],['دندانپزشکی کودکان','Pediatric']]];
+  const fmt=new Intl.DateTimeFormat(LANG==='fa'?'fa-IR-u-ca-persian':'en-US',{weekday:'short',day:'numeric',month:'short'});
+  const days=[];for(let i=1;days.length<5;i++){const d=new Date();d.setDate(d.getDate()+i);if(d.getDay()!==5)days.push(fmt.format(d))}
+  const slots=['09:00','09:30','10:00','10:30','11:00','16:00','16:30','17:00','17:30','18:00'];
+  let doc=0,day=0,slot=null,done=null;
+  const taken=(d,s)=>((doc*7+d*3+s*5)%4)===0;
+  function draw(){root.innerHTML=`<div class="dm" style="--c:#0E8A7E;--cl:#DDF3F0;--bg:#F5FAF9"><nav class="snav"><span class="lg">${t('کلینیک دندانپزشکی لبخند','Labkhand Dental Clinic')}</span><a class="on">${t('نوبت‌دهی آنلاین','Book online')}</a><a>${t('خدمات','Services')}</a><span class="sp"></span><span class="mu ltr" style="font-size:12px">035-3xxx-xxxx</span></nav>
+    <div class="body">${done?`<div class="dc fade" style="max-width:380px;margin:20px auto;text-align:center"><div style="font-size:30px">✅</div><h5>${t('نوبت شما ثبت شد','Your appointment is booked')}</h5><p>${P(docs[doc][0])}<br><b>${days[day]} · <span class="ltr">${slots[slot]}</span></b></p><p class="mu" style="font-size:12px">${t('کد پیگیری','Reference')} <b class="mono">LB-${done}</b> · ${t('پیامک یادآوری یک روز قبل ارسال می‌شود.','An SMS reminder is sent a day before.')}</p><button class="btn gh sm" data-a="again">${t('نوبت دیگر','Book another')}</button></div>`:`
+    <h6>${t('۱. انتخاب پزشک','1. Choose a dentist')}</h6><div class="g3" style="margin-bottom:14px">${docs.map((d,i)=>`<button class="dc row" data-d="${i}" style="text-align:start;flex-wrap:nowrap;${i===doc?'border-color:var(--c);background:var(--cl)':''}"><span class="av">${P(d[0]).split(' ')[1][0]}</span><span><b style="font-size:12.5px;display:block">${P(d[0])}</b><span class="mu" style="font-size:11.5px">${P(d[1])}</span></span></button>`).join('')}</div>
+    <h6>${t('۲. روز و ساعت','2. Day & time')}</h6><div class="chips" style="margin-bottom:10px">${days.map((d,i)=>`<button class="chip ${i===day?'on':''}" data-day="${i}">${d}</button>`).join('')}</div>
+    <div class="slots" style="display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-bottom:14px">${slots.map((s,i)=>{const off=taken(day,i);return `<button class="slot ${off?'off':''} ${slot===i?'on':''}" ${off?'disabled':''} data-s="${i}"><span class="ltr">${s}</span></button>`}).join('')}</div>
+    <div class="row"><input id="cm" class="ltr" placeholder="${t('شماره موبایل','Mobile number')}" style="max-width:220px" inputmode="tel"><button class="btn" data-a="ok" ${slot==null?'disabled':''}>${t('ثبت نوبت','Confirm booking')}</button></div>`}</div></div>`}
+  if(pv)slot=2;draw();if(pv)return;
+  root.onclick=e=>{const b=e.target.closest('button');if(!b)return;const m=root.querySelector('#cm'),mv=m?m.value:'';
+    if(b.dataset.d!=null){doc=+b.dataset.d;slot=null}if(b.dataset.day!=null){day=+b.dataset.day;slot=null}if(b.dataset.s!=null)slot=+b.dataset.s;
+    if(b.dataset.a==='ok'){if(toEn(mv).replace(/\D/g,'').length<10){dtoast(root,t('شماره موبایل را درست وارد کنید','Enter a valid mobile number'));return}done=70000+Math.floor(Math.random()*9999)}
+    if(b.dataset.a==='again'){done=null;slot=null}
+    draw();const m2=root.querySelector('#cm');if(m2)m2.value=mv};
+}
+
+/* ============ S3. Cafe QR menu (phone) ============ */
+function dCafe(root,pv){
+  const cats=[['hot',['نوشیدنی گرم','Hot drinks']],['cold',['نوشیدنی سرد','Cold drinks']],['cake',['کیک و دسر','Cakes']]];
+  const menu=[['hot',['اسپرسو','Espresso'],95000],['hot',['کاپوچینو','Cappuccino'],135000],['hot',['چای زعفرانی','Saffron tea'],110000],['cold',['آیس لاته','Iced latte'],150000],['cold',['شربت سکنجبین','Sekanjabin'],90000],['cake',['باقلوای یزدی','Yazdi baklava'],120000],['cake',['چیزکیک','Cheesecake'],185000]];
+  let cat='hot',ord={},sent=false;
+  const tot=()=>Object.entries(ord).reduce((a,[i,q])=>a+menu[i][2]*q,0),cnt=()=>Object.values(ord).reduce((a,b)=>a+b,0);
+  function draw(){root.innerHTML=`<div class="dm phonewrap" style="--c:#7B4A2A;--cl:#F2E6DA;--bg:#EFE9E2;padding:18px 0"><div class="phone"><div class="scr"><div class="notch"></div>
+    <div class="phead" style="padding:38px 16px 12px;background:linear-gradient(160deg,#4A2C1A,#7B4A2A);color:#fff"><b style="font-size:16px">${t('کافه بادگیر','Badgir Café')}</b><div style="font-size:11.5px;opacity:.75">${t('میز ۷ · منوی دیجیتال','Table 7 · Digital menu')}</div></div>
+    ${sent?`<div class="fade" style="flex:1;display:grid;place-items:center;text-align:center;padding:20px"><div><div style="font-size:36px">☕</div><b>${t('سفارش به آشپزخانه رسید','Order sent to the bar')}</b><p class="mu" style="font-size:12px">${t('حدود ۸ دقیقه دیگر سر میز شماست.','About 8 minutes to your table.')}</p><button class="btn sm gh" data-a="new">${t('سفارش جدید','New order')}</button></div></div>`:`
+    <div class="chips" style="padding:10px 12px;flex-wrap:nowrap;overflow:auto">${cats.map(c=>`<button class="chip ${cat===c[0]?'on':''}" data-c="${c[0]}" style="white-space:nowrap">${P(c[1])}</button>`).join('')}</div>
+    <div style="flex:1;overflow:auto;padding:0 12px">${menu.map((m,i)=>m[0]!==cat?'':`<div class="row fade" style="background:#fff;border-radius:12px;padding:9px;margin-bottom:8px;flex-wrap:nowrap"><div class="ph" style="width:44px;height:44px;flex:none;border-radius:10px">☕</div><div style="flex:1"><b style="font-size:12.5px;display:block">${P(m[1])}</b><span class="mu" style="font-size:11.5px">${TM(m[2])}</span></div>${ord[i]?`<button class="btn sm gh" style="padding:0 8px" data-m="${i}">−</button><b>${N(ord[i])}</b>`:''}<button class="btn sm" style="padding:0 9px" data-p="${i}">+</button></div>`).join('')}</div>
+    <div style="padding:10px 12px 18px;background:#fff;border-top:1px solid var(--ln)"><button class="btn" style="width:100%" data-a="send" ${cnt()?'':'disabled'}>${cnt()?t(`ثبت سفارش · ${N(cnt())} قلم · ${TM(tot())}`,`Order · ${cnt()} items · ${TM(tot())}`):t('یک مورد انتخاب کنید','Pick an item')}</button></div>`}</div></div></div>`}
+  if(pv)ord={1:2,2:1};draw();if(pv)return;
+  root.onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.c){cat=b.dataset.c}if(b.dataset.p!=null)ord[b.dataset.p]=(ord[b.dataset.p]||0)+1;if(b.dataset.m!=null){ord[b.dataset.m]--;if(!ord[b.dataset.m])delete ord[b.dataset.m]}if(b.dataset.a==='send'){sent=true;ord={}}if(b.dataset.a==='new')sent=false;draw()};
+}
+
+/* ============ S4. Messenger bot ============ */
+function dBot(root,pv){
+  const menu=[['track',t('📦 پیگیری سفارش','📦 Track order')],['hours',t('🕘 ساعات کاری','🕘 Opening hours')],['req',t('📝 درخواست مشاوره','📝 Request a call')]];
+  let msgs=[{me:0,tx:t('سلام 👋 به ربات فروشگاه خوش آمدید. چه کمکی از دستم برمی‌آید؟','Hi 👋 Welcome to the store bot. How can I help?'),b:menu}],mode=null,name='';
+  function reply(tx,b){setTimeout(()=>{msgs.push({me:0,tx,b});draw()},600)}
+  function handle(v,key){
+    if(key==='track'){mode='track';reply(t('کد سفارش را بفرستید (مثلاً 3318)','Send your order code (e.g. 3318)'))}
+    else if(key==='hours'){mode=null;reply(t('شنبه تا پنجشنبه ۹ تا ۲۱ · جمعه‌ها تعطیل','Sat–Thu 9:00–21:00 · Closed Fridays'),menu)}
+    else if(key==='req'){mode='name';reply(t('اسم شما چیه؟','What’s your name?'))}
+    else if(mode==='track'){const c=toEn(v).replace(/\D/g,'');mode=null;reply(c?t(`سفارش ${esc(c)}: ارسال شده ✅ · کد مرسوله پست: 6411 2208 7713`,`Order ${esc(c)}: shipped ✅ · post tracking: 6411 2208 7713`):t('کد معتبر نیست.','That code isn’t valid.'),menu)}
+    else if(mode==='name'){name=v;mode='phone';reply(t(`خوشبختم ${esc(v)}! شماره تماستون؟`,`Nice to meet you, ${esc(v)}! Your phone number?`))}
+    else if(mode==='phone'){mode=null;reply(t(`ممنون ${esc(name)}، کارشناس ما امروز تماس می‌گیرد. درخواست در پنل ادمین ثبت شد ✔️`,`Thanks ${esc(name)} — an agent will call you today. Logged in the admin panel ✔️`),menu)}
+    else reply(t('متوجه نشدم؛ یکی از گزینه‌ها را انتخاب کنید.','Sorry, I didn’t get that — pick an option.'),menu)}
+  function draw(){const oi=root.querySelector('#bi'),ov=oi?oi.value:'';root.innerHTML=`<div class="dm" style="--c:#2AABEE;--cl:#E3F4FD;--bg:#E7EEF3"><div class="top"><span class="lg" style="border-radius:50%">🤖</span><div><b>${t('ربات فروشگاه','Store bot')}</b><div class="mu" style="font-size:11.5px">${t('تلگرام · بله · ایتا','Telegram · Bale · Eitaa')}</div></div></div>
+    <div class="chat" id="bc" style="height:360px;background:linear-gradient(#DCE7EF,#E9EFE4)">${msgs.map((m,mi)=>`<div class="msg ${m.me?'me':'ot'}">${m.me?esc(m.tx):m.tx}${m.b&&mi===msgs.length-1?`<div class="ibtns">${m.b.map(x=>`<button data-k="${x[0]}">${x[1]}</button>`).join('')}</div>`:''}</div>`).join('')}</div>
+    <form class="cin" id="bf"><input id="bi" placeholder="${t('پیام…','Message…')}" autocomplete="off"><button class="btn" aria-label="send">${IC.send}</button></form></div>`;
+    const c=root.querySelector('#bc');c.scrollTop=c.scrollHeight;root.querySelector('#bi').value=ov;
+    if(!pv)root.querySelector('#bf').onsubmit=e=>{e.preventDefault();const i=root.querySelector('#bi'),v=i.value.trim();if(!v)return;i.value='';msgs.push({me:1,tx:v});draw();handle(v)}}
+  if(pv){msgs.push({me:1,tx:t('📦 پیگیری سفارش','📦 Track order')},{me:0,tx:t('کد سفارش را بفرستید (مثلاً 3318)','Send your order code (e.g. 3318)')},{me:1,tx:'3318'},{me:0,tx:t('سفارش 3318: ارسال شده ✅','Order 3318: shipped ✅'),b:menu})}
+  draw();if(pv)return;
+  root.onclick=e=>{const b=e.target.closest('[data-k]');if(!b)return;msgs.push({me:1,tx:b.textContent});draw();handle('',b.dataset.k)};
+}
+
+/* ============ S5. Eco-lodge app (phone) ============ */
+function dHotel(root,pv){
+  const L=[[['خانه سنتی لاله','Laleh Traditional House'],['محله فهادان','Fahadan quarter'],2400000,4.8,'#C98B4E'],[['اقامتگاه بادگیر','Badgir Guesthouse'],['نزدیک مسجد جامع','Near Jameh Mosque'],1850000,4.6,'#8E6B4A'],[['بوم‌گردی خرانق','Kharanaq Eco-lodge'],['روستای خرانق','Kharanaq village'],1300000,4.9,'#A9744F']];
+  let sel=pv?null:null,nights=2,tab='home',booked=false;
+  function scr(){if(booked)return `<div class="fade" style="flex:1;display:grid;place-items:center;text-align:center;padding:20px"><div><div style="font-size:36px">🏡</div><b>${t('رزرو قطعی شد','Booking confirmed')}</b><p class="mu" style="font-size:12px">${P(L[sel][0])} · ${N(nights)} ${t('شب','nights')}</p><button class="btn sm gh" data-a="home">${t('بازگشت','Back')}</button></div></div>`;
+    if(sel!=null){const h=L[sel];return `<div class="fade" style="flex:1;overflow:auto"><div style="height:150px;background:linear-gradient(160deg,${h[4]},#3a2a1e);position:relative"><button data-a="home" style="position:absolute;top:40px;inset-inline-start:12px;background:#fff;border-radius:50%;width:30px;height:30px">${t('→','←')}</button></div><div style="padding:14px"><b style="font-size:16px">${P(h[0])}</b><div class="mu" style="font-size:12px">📍 ${P(h[1])} · ★ ${N(h[3])}</div><p style="font-size:12px;margin:8px 0">${t('اتاق‌های دور حیاط با حوض و بادگیر، صبحانه سنتی و تور پیاده شهر تاریخی.','Rooms around a courtyard with a pool and windcatcher, traditional breakfast and an old-town walking tour.')}</p><div class="row" style="background:#fff;border-radius:12px;padding:8px 10px"><span style="font-size:12.5px">${t('تعداد شب','Nights')}</span><span class="sp"></span><button class="btn sm gh" style="padding:0 9px" data-n="-1">−</button><b>${N(nights)}</b><button class="btn sm gh" style="padding:0 9px" data-n="1">+</button></div><div class="row" style="margin:12px 0"><span class="mu">${t('جمع','Total')}</span><span class="sp"></span><b>${TM(h[2]*nights)}</b></div><button class="btn" style="width:100%" data-a="book">${t('رزرو و پرداخت','Book & pay')}</button></div></div>`}
+    return `<div style="flex:1;overflow:auto;padding:0 12px"><input placeholder="🔍 ${t('جستجوی اقامتگاه در یزد','Search stays in Yazd')}" style="margin:10px 0;border-radius:12px">${L.map((h,i)=>`<button class="fade" data-h="${i}" style="display:block;width:100%;text-align:start;background:#fff;border-radius:14px;overflow:hidden;margin-bottom:10px"><div style="height:86px;background:linear-gradient(160deg,${h[4]},#3a2a1e)"></div><div style="padding:8px 10px"><b style="font-size:13px">${P(h[0])}</b><div class="row mu" style="font-size:11.5px"><span>${P(h[1])}</span><span class="sp"></span><span>★ ${N(h[3])}</span></div><div style="font-size:12px">${TM(h[2])} <span class="mu">/ ${t('شب','night')}</span></div></div></button>`).join('')}</div>`}
+  function draw(){root.innerHTML=`<div class="dm phonewrap" style="--c:#B8642E;--cl:#F6E7DA;--bg:#ECE6DF;padding:18px 0"><div class="phone"><div class="scr"><div class="notch"></div><div class="phead" style="padding:38px 14px 4px"><b style="font-size:16px">${t('اقامت یزد','Stay Yazd')}</b><div class="mu" style="font-size:11.5px">${t('اپلیکیشن رزرو اقامتگاه سنتی','Traditional stays booking app')}</div></div>${scr()}<div class="row" style="justify-content:space-around;padding:8px 0 14px;background:#fff;border-top:1px solid var(--ln);font-size:11px">${[['🏠',t('خانه','Home')],['❤',t('علاقه‌مندی','Saved')],['🧾',t('رزروها','Trips')],['👤',t('پروفایل','Profile')]].map((x,i)=>`<span style="text-align:center;color:${i===0?'var(--c)':'var(--mu)'}">${x[0]}<br>${x[1]}</span>`).join('')}</div></div></div></div>`}
+  draw();if(pv)return;
+  root.onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.h!=null){sel=+b.dataset.h;nights=2}if(b.dataset.n)nights=Math.max(1,nights+ +b.dataset.n);if(b.dataset.a==='home'){sel=null;booked=false}if(b.dataset.a==='book')booked=true;draw()};
+}
+
+/* ============ S6. Analytics dashboard ============ */
+function dAnalytics(root,pv){
+  const R={w:{lb:[['ش','Sa'],['ی','Su'],['د','Mo'],['س','Tu'],['چ','We'],['پ','Th'],['ج','Fr']],v:[42,51,47,63,58,72,39],k:[372,'12.4',1840,'3.1']},m:{lb:Array.from({length:10},(_,i)=>[N(i*3+1),String(i*3+1)]),v:[210,240,228,265,290,276,310,335,322,360],k:[8420,'11.8',41200,'3.4']},y:{lb:[['فرو','Apr'],['ارد','May'],['خرد','Jun'],['تیر','Jul'],['مرد','Aug'],['شهر','Sep'],['مهر','Oct'],['آبا','Nov']],v:[5.1,5.8,6.2,6.0,7.1,7.6,8.0,8.4],k:[96300,'10.9',468000,'3.6']}};
+  let r='m';
+  function chart(d){const nr=root.clientWidth>0&&root.clientWidth<520,W=nr?340:520,H=nr?200:170,mx=Math.max(...d.v)*1.1,mn=Math.min(...d.v)*.8,x=i=>20+i*(W-40)/(d.v.length-1),y=v=>H-20-(v-mn)/(mx-mn)*(H-40);const pts=d.v.map((v,i)=>`${x(i)},${y(v)}`).join(' ');
+    return `<svg class="ch" viewBox="0 0 ${W} ${H}" style="direction:ltr">${[0,1,2,3].map(i=>`<line x1="20" x2="${W-20}" y1="${20+i*(H-40)/3}" y2="${20+i*(H-40)/3}" stroke="#ECEDF1"/>`).join('')}<polygon points="20,${H-20} ${pts} ${W-20},${H-20}" fill="var(--c)" opacity=".1"/><polyline points="${pts}" fill="none" stroke="var(--c)" stroke-width="2.5" stroke-linejoin="round"/>${d.v.map((v,i)=>`<circle cx="${x(i)}" cy="${y(v)}" r="3.5" fill="#fff" stroke="var(--c)" stroke-width="2"/>${!nr||i%2===0||d.v.length<9?`<text x="${x(i)}" y="${H-3}" font-size="${nr?12:10}" text-anchor="middle" fill="#8A8D98" font-family="Vazirmatn,Tahoma">${P(d.lb[i])}</text>`:''}`).join('')}</svg>`}
+  function draw(){const d=R[r];root.innerHTML=`<div class="dm" style="--c:#5B4BDB;--cl:#E9E6FC"><div class="top"><span class="lg">▦</span><b>${t('داشبورد مدیریتی فروش','Sales management dashboard')}</b><span class="sp"></span><div class="chips">${[['w',t('۷ روز','7 days')],['m',t('۳۰ روز','30 days')],['y',t('امسال','This year')]].map(x=>`<button class="chip ${r===x[0]?'on':''}" data-r="${x[0]}">${x[1]}</button>`).join('')}</div></div>
+    <div class="body fade"><div class="kpis"><div class="kpi"><small>${t('سفارش‌ها','Orders')}</small><b>${N(d.k[0])}</b><em>▲ ${N(+d.k[1])}${PC()}</em></div><div class="kpi"><small>${t('نرخ تبدیل','Conversion')}</small><b>${N(+d.k[3])}${PC()}</b><em>▲ ${N(0.4)}</em></div><div class="kpi"><small>${t('بازدید','Visits')}</small><b>${N(d.k[2])}</b><em>▲ ${N(8)}${PC()}</em></div><div class="kpi"><small>${t('مرجوعی','Returns')}</small><b>${N(1.2)}${PC()}</b><em class="dn">▼ ${N(0.3)}</em></div></div>
+    <div class="g2"><div class="dc"><h6>${r==='y'?t('فروش ماهانه (میلیارد تومان)','Monthly revenue (B Toman)'):t('سفارش‌ها','Orders')}</h6>${chart(d)}</div><div class="dc"><h6>${t('پرفروش‌ترین‌ها','Top products')}</h6>${[[t('ست چای','Tea set'),82],[t('گلدان دست‌ساز','Vase'),64],[t('کاسه سفالی','Bowl'),51],[t('تنگ فیروزه‌ای','Jug'),37]].map(p=>`<div style="margin:7px 0"><div class="row" style="font-size:12.5px"><span>${p[0]}</span><span class="sp"></span><span class="mu">${N(p[1])}</span></div><div class="prog"><i style="width:${p[1]}%"></i></div></div>`).join('')}<p class="mu" style="font-size:11.5px;margin-top:10px">${t('داده‌ها مستقیم از پایگاه داده فروش خوانده می‌شود.','Data is read live from the sales database.')}</p></div></div></div></div>`}
+  draw();if(pv)return;
+  root.onclick=e=>{const b=e.target.closest('[data-r]');if(b){r=b.dataset.r;draw()}};
+}
+
+/* ===== fonts: jsDelivr (reachable in Iran) + Google Fonts fallback, both non-blocking ===== */
+['https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css','https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap'].forEach(h=>{const l=document.createElement('link');l.rel='stylesheet';l.href=h;document.head.appendChild(l)});
+/* ===== projects ===== */
+const PROJECTS=[
+ {id:'shetab',k:'real',fn:dShetab,bg:'#1E2130',orb:'rgba(224,122,63,.25)',url:'shetab-erp',cat:['نرم‌افزار سازمانی ERP','Enterprise ERP'],title:['نرم‌افزار سازمانی شتاب','Shetab ERP'],desc:['ERP یکپارچه برای کارخانه‌ها: انبار، فروش، مالی و پرسنل در یک سامانه، نصب روی سرور خود مشتری، همراه با سامانه لایسنس چندلایه و قفل سخت‌افزاری.','An integrated ERP for factories — inventory, sales, finance and HR in one system, installed on the client’s own server, with a multi-layer hardware-locked license.'],stack:['PHP','SQL Server','JavaScript','REST API'],status:['در حال توسعه','In development']},
+ {id:'school',k:'real',fn:dSchool,bg:'#DDEFE5',orb:'rgba(46,125,91,.18)',url:'orouj-school',cat:['اتوماسیون آموزشی','Education automation'],title:['اتوماسیون مدرسه عروج اندیشه یزد','Orouj Andisheh School Automation'],desc:['سامانه یکپارچه اداره مدرسه: اطلاعات دانش‌آموزان، پنل والدین، شهریه و امور مالی، منابع انسانی (قرارداد، فیش حقوقی، مرخصی) و بازارچه.','An all-in-one school system: student records, parent portal, tuition and finance, HR (contracts, payslips, leave) and an in-school shop.'],stack:['SQL Server','JavaScript','HTML/CSS'],role:['پروژه تیمی · نقش من: پایگاه داده و ماژول‌های مالی و اداری','Team project · my part: database, finance & admin modules']},
+ {id:'azinpanel',k:'real',fn:dAzinPanel,bg:'#F1E3D3',orb:'rgba(156,91,46,.18)',url:'azin-dealers',cat:['پنل فروش و انبار','Sales & warehouse portal'],title:['پنل نمایندگی‌های آذین پلاست','Azin Plast Dealer Portal'],desc:['فروش از طریق نمایندگی‌های سراسر کشور: ثبت سفارش نماینده، تأیید مدیر، مدیریت انبار و ارسال، اعتبار نماینده و گزارش فروش.','Nationwide dealer sales: dealer orders, manager approval, warehouse and shipping, dealer credit and sales reports.'],stack:['Laravel','MySQL','Livewire']},
+ {id:'azinsite',k:'real',fn:dAzinSite,bg:'#EEE1CF',orb:'rgba(160,102,47,.18)',url:'azinpi.com',cat:['وب‌سایت شرکتی و سئو','Corporate site & SEO'],title:['بازطراحی سایت آذین پلاست ایساتیس','Azin Plast Website Redesign'],desc:['سایت کاتالوگ تولیدکننده قاب و کتیبه با استعلام قیمت و اتصال به نماینده هر استان، کاملاً ریسپانسیو و بهینه‌شده برای سئو.','A catalogue site for a frame & cornice manufacturer with quote requests routed to each province’s dealer — fully responsive and SEO-optimised.'],stack:['Laravel','Blade','SEO']},
+ {id:'bom',k:'real',fn:dBom,bg:'#DFE6F4',orb:'rgba(62,92,154,.18)',url:'bom-crm',cat:['تولید و CRM','Manufacturing & CRM'],title:['سامانه BOM و CRM واحد تولیدی','BOM & CRM for a Manufacturer'],desc:['ساختار هر محصول و مواد اولیه‌اش، محاسبه نیاز مواد بر اساس برنامه تولید و کسری انبار، به‌همراه قیف فروش مشتریان صنعتی.','Product structures and raw materials, material requirements from the production plan with shortage alerts, plus an industrial sales pipeline.'],stack:['React','Node.js','SQL Server']},
+ {id:'ticket',k:'real',fn:dTicket,bg:'#DCE7FA',orb:'rgba(44,107,216,.18)',url:'nafis-support',cat:['پشتیبانی مشتری','Customer support'],title:['سامانه تیکت نفیس گستر','Nafis Gostar Ticketing'],desc:['مشتری از پنل خودش درخواست ثبت می‌کند و کارشناس از پنل جدا پاسخ می‌دهد؛ با وضعیت «دیده شد» مثل پیام‌رسان‌ها.','Customers open tickets from their panel and agents reply from a separate one — with messenger-style “seen” receipts.'],stack:['SQL Server','JavaScript','Stored Procedures']},
+ {id:'sms',k:'real',fn:dSms,bg:'#D9EFE7',orb:'rgba(31,138,106,.18)',url:'sms-listener',cat:['اتصال سامانه‌ها','System integration'],title:['سرویس ارسال خودکار پیامک','Automated SMS Service'],desc:['سرویسی همیشه‌روشن که پیامک‌های صف را از پایگاه داده برمی‌دارد و با چند سامانه پیامکی (از جمله درگاه ESB با OAuth) ارسال می‌کند.','An always-on service that picks queued SMS from the database and sends them through multiple gateways, including an OAuth-secured ESB.'],stack:['Python','SQL Server','OAuth','REST']},
+ {id:'elgha',k:'real',fn:dElgha,bg:'#F6E0D2',orb:'rgba(217,98,43,.18)',url:'erfansteelco.com',cat:['وردپرس و پورتال','WordPress & portal'],title:['سایت و پورتال القا الکترونیک','Elgha Electronic Website & Portal'],desc:['بازسازی سایت سازنده کوره‌های القایی: معرفی محصولات و پروژه‌ها، پورتال اختصاصی مشتریان با پیشرفت پروژه و فرم‌های درخواست کارکنان.','Rebuild for an induction-furnace maker: products and projects, a private customer portal with project progress, and staff request forms.'],stack:['WordPress','PHP','Elementor'],status:['در حال اجرا','In progress']},
+ {id:'extract',k:'real',fn:dExtract,bg:'#E9E1F7',orb:'rgba(122,79,196,.18)',url:'data-extract',cat:['ساماندهی داده','Data structuring'],title:['تبدیل قراردادهای رفاهی به پایگاه داده','Welfare Contracts → Database'],desc:['سند ۶۶ صفحه‌ای قراردادهای یک شرکت دولتی به جدول ساخت‌یافته تبدیل شد: ۱۲۲ مرکز و ۲۲۳ شرط تخفیف و اقساط، با علامت‌گذاری موارد مبهم.','A 66-page contracts PDF for a public utility turned into structured tables — 122 centers and 223 discount/installment terms, with ambiguous items flagged.'],stack:['Python','Excel','SQL']},
+ {id:'payroll',k:'real',fn:dPayroll,bg:'#D8EEF0',orb:'rgba(15,124,140,.18)',url:'payroll-import',cat:['منابع انسانی','HR tooling'],title:['ورود فیش حقوقی از اکسل','Payroll Excel Import'],desc:['کاربر فایل اکسل فیش را بارگذاری می‌کند؛ ستون‌های فارسی خودکار به ستون‌های پایگاه داده تطبیق داده می‌شوند و داده‌ها مستقیم ثبت می‌شوند.','Users upload the payslip Excel; Persian headers are auto-mapped to database columns and rows are inserted directly.'],stack:['JavaScript','SheetJS','SQL Server']},
+ {id:'guard',k:'real',fn:dGuard,bg:'#E3ECD8',orb:'rgba(75,107,47,.18)',url:'guard-roster',cat:['زمان‌بندی خودکار','Auto scheduling'],title:['برنامه خودکار پست نگهبانی','Automatic Guard Roster'],desc:['با فهرست افراد، پست‌ها و قوانین تقسیم، جدول نوبت‌های نگهبانی را خودکار و عادلانه می‌چیند؛ با رعایت استراحت بین نوبت‌ها.','Builds fair guard-duty rosters automatically from people, posts and rules — including rest between shifts.'],stack:['JavaScript','HTML/CSS']},
+ {id:'sale',k:'real',fn:dSale,bg:'#FADFD0',orb:'rgba(194,65,12,.16)',url:'quick-sale',cat:['باشگاه مشتریان','Loyalty club'],title:['فرم ثبت فروش سریع','Quick Sale Registration'],desc:['فروشنده با کد عضویت یا موبایل مشتری را پیدا می‌کند و خریدش را در چند ثانیه ثبت می‌کند؛ امتیاز باشگاه هم خودکار محاسبه می‌شود.','Cashiers find members by code or mobile and log purchases in seconds; loyalty points are calculated automatically.'],stack:['JavaScript','SQL Server']},
+ {id:'yz',k:'real',fn:dYz,bg:'#20232C',orb:'rgba(242,107,58,.22)',url:'yz-studio',cat:['نرم‌افزار دسکتاپ','Desktop software'],title:['محیط توسعه بومی YZ Studio','YZ Studio — Local IDE'],desc:['نرم‌افزار دسکتاپ برای برنامه‌نویسان با ویرایشگر کد، دستیار هوشمند کدنویسی و مدیریت فایل‌ها؛ کاملاً آفلاین و جایگزین بومی ابزارهای خارجی.','A desktop IDE with code editor, AI coding assistant and file manager — fully offline, a local alternative to foreign tools.'],stack:['Electron','Node.js','Local LLM']},
+ {id:'shop',k:'sim',fn:dShop,bg:'#DCEEF3',orb:'rgba(31,110,140,.18)',url:'meybod-pottery',cat:['فروشگاه آنلاین','E-commerce'],title:['فروشگاه آنلاین سفال میبد','Meybod Pottery Online Shop'],desc:['فروشگاه با سبد خرید، مراحل ثبت سفارش، درگاه پرداخت و کد رهگیری. مناسب هر کسب‌وکاری که می‌خواهد آنلاین بفروشد.','A store with cart, checkout steps, payment gateway and tracking code — for any business that wants to sell online.'],stack:['WooCommerce','Laravel','Payment Gateway']},
+ {id:'clinic',k:'sim',fn:dClinic,bg:'#D6EFEB',orb:'rgba(14,138,126,.18)',url:'labkhand-clinic',cat:['نوبت‌دهی آنلاین','Online booking'],title:['نوبت‌دهی کلینیک دندانپزشکی','Dental Clinic Booking'],desc:['انتخاب پزشک، روز و ساعت خالی، ثبت نوبت و پیامک یادآوری. برای مطب، سالن زیبایی، آموزشگاه یا هر کار نوبتی.','Pick a doctor, day and free slot, confirm and get an SMS reminder — for clinics, salons, schools or any appointment business.'],stack:['React','Node.js','SMS API']},
+ {id:'cafe',k:'sim',fn:dCafe,bg:'#E8DCCF',orb:'rgba(123,74,42,.2)',url:'badgir-cafe',cat:['منوی دیجیتال QR','QR digital menu'],title:['منوی دیجیتال کافه بادگیر','Badgir Café QR Menu'],desc:['مشتری QR روی میز را اسکن می‌کند، منو را می‌بیند و سفارش مستقیم به آشپزخانه می‌رسد.','Guests scan the table QR, browse the menu and send orders straight to the bar.'],stack:['PWA','JavaScript']},
+ {id:'bot',k:'sim',fn:dBot,bg:'#D8E8F2',orb:'rgba(42,171,238,.2)',url:'store-bot',cat:['ربات پیام‌رسان','Messenger bot'],title:['ربات فروشگاه در تلگرام و بله','Store Bot for Telegram & Bale'],desc:['پیگیری سفارش، پاسخ به سوالات پرتکرار و ثبت درخواست مشاوره، متصل به پنل مدیریت فروشگاه.','Order tracking, FAQ answers and callback requests — connected to the store’s admin panel.'],stack:['Python','Bot API','SQL']},
+ {id:'hotel',k:'sim',fn:dHotel,bg:'#EADDD0',orb:'rgba(184,100,46,.2)',url:'stay-yazd',cat:['اپلیکیشن موبایل','Mobile app'],title:['اپلیکیشن رزرو اقامتگاه یزد','Stay Yazd — Booking App'],desc:['اپ موبایل برای رزرو اقامتگاه‌های سنتی و بوم‌گردی: جستجو، جزئیات، انتخاب شب‌ها و پرداخت.','A mobile app for booking traditional guesthouses and eco-lodges: search, details, nights and payment.'],stack:['React Native','Laravel API']},
+ {id:'analytics',k:'sim',fn:dAnalytics,bg:'#E4E1F8',orb:'rgba(91,75,219,.18)',url:'sales-dashboard',cat:['داشبورد و گزارش','Dashboards & BI'],title:['داشبورد مدیریتی فروش','Sales Management Dashboard'],desc:['شاخص‌های کلیدی، نمودار روند و پرفروش‌ترین‌ها به‌صورت زنده از پایگاه داده؛ برای تصمیم‌گیری سریع مدیران.','Live KPIs, trend charts and best-sellers straight from your database — for faster management decisions.'],stack:['React','SQL Server','Charts']}
+];
+const SERVICES=[
+ ['ERP',['سامانه یکپارچه سازمانی (ERP)','Integrated ERP'],['انبار، فروش، مالی و پرسنل در یک نرم‌افزار؛ بدون اطلاعات تکراری و پراکنده.','Inventory, sales, finance and HR in one system — no duplicate, scattered data.'],'shetab'],
+ ['HR',['اتوماسیون اداری و منابع انسانی','Office & HR automation'],['پرونده پرسنل، قرارداد، مرخصی، فیش حقوقی و گردش درخواست‌ها تا تأیید مدیر.','Staff files, contracts, leave, payslips and approval workflows.'],'payroll'],
+ ['EDU',['سامانه آموزشی و مدرسه','School & education systems'],['پرونده دانش‌آموز، پنل والدین، شهریه، کارنامه و حضور و غیاب.','Student records, parent portal, tuition, report cards and attendance.'],'school'],
+ ['CRM',['مدیریت ارتباط با مشتری (CRM)','Customer relationship (CRM)'],['سوابق مشتری، پیگیری‌ها و یادآورهای خودکار.','Customer history, follow-ups and automatic reminders.'],'bom'],
+ ['TKT',['سامانه تیکت و پاسخگویی','Ticketing & helpdesk'],['ثبت درخواست، ارجاع به کارشناس و پیگیری وضعیت توسط متقاضی.','Requests, agent assignment and status tracking for the requester.'],'ticket'],
+ ['OMS',['مدیریت سفارش، انبار و ارسال','Orders, warehouse & shipping'],['مسیر کالا از ثبت سفارش تا خروج از انبار و تحویل.','Track goods from order to dispatch and delivery.'],'azinpanel'],
+ ['BOM',['ساختار محصول در تولید (BOM)','Bill of materials'],['هر محصول از چه قطعات و موادی ساخته می‌شود و برای تولید چه می‌خواهید.','What each product is made of and what production needs.'],'bom'],
+ ['API',['اتصال سامانه‌ها و پیامک خودکار','Integrations & automated SMS'],['اتصال نرم‌افزار به سامانه‌های پیامکی، درگاه پرداخت و نرم‌افزارهای دیگر سازمان.','Connect your software to SMS gateways, payment gateways and your other systems.'],'sms'],
+ ['SCH',['زمان‌بندی و شیفت‌بندی خودکار','Auto scheduling & shifts'],['چیدن جدول شیفت یا نوبت‌ها طبق قوانین شما.','Shift and roster planning from your rules.'],'guard'],
+ ['LYL',['باشگاه مشتریان و ثبت فروش','Loyalty & point of sale'],['شناسایی اعضا، ثبت سریع خرید و امتیازدهی.','Identify members, log purchases fast, award points.'],'sale'],
+ ['WEB',['وب‌سایت شرکتی و پورتال','Corporate websites & portals'],['معرفی شرکت، کاتالوگ، پورتال مشتری و سئو؛ اختصاصی یا وردپرس.','Company sites, catalogues, customer portals and SEO — custom or WordPress.'],'elgha'],
+ ['SHP',['فروشگاه اینترنتی','Online stores'],['سبد خرید، درگاه پرداخت، اینماد و پنل مدیریت سفارش‌ها.','Cart, payment gateway, trust badge setup and order admin.'],'shop'],
+ ['BKG',['نوبت‌دهی و رزرو آنلاین','Online booking'],['نوبت مطب، سالن، آموزشگاه یا رزرو اقامتگاه با پیامک یادآوری.','Appointments and reservations with SMS reminders.'],'clinic'],
+ ['APP',['اپلیکیشن موبایل','Mobile apps'],['اپ اندروید و iOS یا وب‌اپ قابل نصب (PWA).','Android & iOS apps or installable web apps (PWA).'],'hotel'],
+ ['BOT',['ربات تلگرام، بله و ایتا','Telegram, Bale & Eitaa bots'],['پاسخگویی خودکار، پیگیری سفارش و ثبت درخواست.','Auto replies, order tracking and lead capture.'],'bot'],
+ ['BI',['داشبورد و گزارش مدیریتی','Dashboards & reporting'],['آمار زنده و نمودار برای تصمیم‌گیری سریع.','Live stats and charts for quick decisions.'],'analytics'],
+ ['DSK',['نرم‌افزار دسکتاپ و آفلاین','Desktop & offline software'],['برنامه قابل نصب روی ویندوز که بدون اینترنت هم کار می‌کند.','Installable Windows apps that work offline.'],'yz'],
+ ['DAT',['تبدیل و انتقال اطلاعات','Data conversion & migration'],['PDF و فایل‌های قدیمی به جدول‌های منظم و قابل جستجو.','PDFs and legacy files into clean, searchable tables.'],'extract']
+];
+const STEPS=[
+ [['گفتگو و نیازسنجی','Discovery'],['نیازها و فرایندهای فعلی را با هم مرور و مکتوب می‌کنیم.','We review and document your needs and current workflows.'],['رایگان','Free']],
+ [['نمونه اولیه سریع','Rapid prototype'],['با کمک هوش مصنوعی، نمونه قابل کلیک را خیلی زود می‌بینید.','With AI, you see a clickable prototype very early.'],['هوش مصنوعی + من','AI + me']],
+ [['طراحی و تأیید','Design & sign-off'],['ظاهر و جریان کار را با هم نهایی می‌کنیم؛ بعد ساخت شروع می‌شود.','We finalise look and flow together before building.'],['تأیید شما','Your approval']],
+ [['ساخت مرحله‌به‌مرحله','Build in stages'],['ایجنت‌ها کد می‌نویسند، من بازبینی و اصلاح می‌کنم و هر بخش را تحویل می‌دهم.','Agents write code; I review, fix and deliver each part.'],['هوش مصنوعی + بازبینی','AI + review']],
+ [['تست و امنیت','Testing & security'],['تست عملکرد، سطح دسترسی‌ها و امنیت سمت سرور.','Functional tests, permissions and server-side security.'],['کنترل کیفیت','QA']],
+ [['استقرار، آموزش و پشتیبانی','Launch & support'],['نصب روی سرور، آموزش کاربران، تحویل سورس و پشتیبانی پس از تحویل.','Deployment, user training, source handover and support.'],['پشتیبانی','Support']]
+];
+const FAQ=[
+ [['آیا هوش مصنوعی روی کیفیت و امنیت پروژه اثر منفی دارد؟','Does AI hurt quality or security?'],['خیر. هوش مصنوعی فقط سرعت کار را بالا می‌برد. همه کدها و طراحی‌ها را خودم بازبینی، تست و اصلاح می‌کنم و مسئولیت کیفیت و امنیت نهایی با من است.','No. AI only speeds things up. I review, test and fix all code and design myself, and I’m responsible for final quality and security.']],
+ [['هوش مصنوعی دقیقاً چه کمکی به من به‌عنوان کارفرما می‌کند؟','How does AI actually help me as a client?'],['تحویل سریع‌تر و هزینه منصفانه‌تر. کارهایی که معمولاً هفته‌ها طول می‌کشد، با این روش در چند روز آماده می‌شود و شما زودتر نتیجه را می‌بینید.','Faster delivery and fairer pricing. Work that usually takes weeks can be ready in days, so you see results sooner.']],
+ [['آیا اطلاعات پروژه من در اختیار هوش مصنوعی قرار می‌گیرد؟','Is my data shared with AI tools?'],['اطلاعات محرمانه و حساس شما مثل رمزها، دیتابیس واقعی و داده‌های مشتریان هرگز وارد ابزارهای هوش مصنوعی نمی‌شود. اگر پروژه محرمانگی بالایی دارد، قبل از شروع بگویید.','Sensitive data — passwords, real databases, customer data — never goes into AI tools. If your project is highly confidential, tell me before we start.']],
+ [['می‌توانید در حوزه کاری من هم پروژه انجام دهید؟','Can you work in my industry?'],['بله. از سایت شرکتی و فروشگاهی تا نرم‌افزارهای اتوماسیون و سامانه‌های داخلی سازمان (ERP، CRM، تیکت و پنل‌های مدیریتی). اگر پروژه‌ای به سخت‌افزار یا تخصص خاصی نیاز داشته باشد، قبل از شروع صادقانه می‌گویم.','Yes — from corporate sites and stores to automation and internal systems (ERP, CRM, ticketing, admin panels). If something needs special hardware or expertise, I’ll say so honestly up front.']],
+ [['بعد از تحویل پشتیبانی دارید؟','Do you offer support after delivery?'],['بله. رفع ایراد و پشتیبانی بعد از تحویل انجام می‌شود و اصلاحات جزئی هم شامل است. امکانات جدید جداگانه توافق می‌شود.','Yes. Bug fixes and support continue after delivery, including minor tweaks. New features are agreed separately.']],
+ [['برای شروع چه چیزهایی لازم است؟','What do I need to get started?'],['محتوا و تصاویر (اگر دارید)، لوگو، دامنه و هاست یا دسترسی سرور. اگر هرکدام را ندارید، در شروع کار راهنمایی می‌کنم.','Content and images (if any), logo, domain and hosting or server access. If you lack any of these, I’ll guide you.']],
+ [['تا چند بار اصلاحات انجام می‌دهید؟','How many revisions are included?'],['تا قبل از تحویل نهایی، اصلاحات معقول در چارچوب توافق اولیه شامل پروژه است. تغییرات خارج از توافق جداگانه محاسبه می‌شود.','Reasonable revisions within the agreed scope are included until final delivery. Out-of-scope changes are quoted separately.']],
+ [['هزینه و زمان پروژه چطور مشخص می‌شود؟','How are price and timeline set?'],['بعد از نیازسنجی، برآورد مکتوب با زمان‌بندی مرحله‌ای می‌دهم. پرداخت هم مرحله‌ای است تا در هر قدم نتیجه را ببینید.','After discovery I send a written estimate with a staged timeline. Payment is staged too, so you see results at every step.']]
+];
+
+/* ===== i18n (English strings; Persian is the page’s own text) ===== */
+const EN={brand:'Alireza Sakhavi',brandSub:'Custom websites & software',nHome:'Home',nWork:'Work',nAbout:'About',nSvc:'Services',nProc:'Process',nFaq:'FAQ',nContact:'Contact',nPrice:'Pricing',ctaPrice:'See pricing',barPrice:'Website & online store pricing 2026',barPriceB:'See prices →',ctaStart:'Start a project',
+ eyebrow:'Independent software developer · Yazd, Iran',h1:'The software your business needs, <em>sooner than you think</em>',lead:'From websites and online stores to ERP, office automation and desktop software. I use AI tools to move faster, but design, review, testing and delivery of every part stay with me.',
+ ctaWork:'See the work',ctaReq:'Request a project',st1n:'13',st1:'projects delivered',st2n:'19',st2:'interactive demos on this page',st3n:'13+',st3:'kinds of software I build',agentNote:'An example of how a project gets built',techT:'Tools:',techRtl:'Persian & RTL',
+ k1:'01 · Work',workH:'What I’ve built — and what I can build',workP:'Click any card to open its interactive demo. Everything runs right here in the page, no install needed.',fAll:'All',fReal:'Delivered projects',fSim:'Buildable samples',
+ workNote:'To protect clients’ confidentiality, demos are simplified versions with fictional data. I show full versions in a meeting. “Buildable samples” simulate the kind of work I take on.',
+ k2:'02 · About',aboutH:'A developer, not an AI operator',aboutP1:'I’m Alireza Sakhavi, a software developer from Yazd. I’ve spent years on enterprise systems, databases and admin panels, and now build software independently for companies and businesses.',aboutP2:'AI is like an always-ready dev team for me: it writes boilerplate, tests and scaffolding in hours. But architecture, security, business logic and final quality are mine. For you: faster delivery, fairer cost, same quality.',
+ cmpH:'Time to deliver a mid-size admin panel (approx.)',cmp1:'Traditional',cmp2:'With AI',cmpNote:'Varies by project; an exact timeline follows discovery.',
+ p1h:'Several times faster',p1:'AI agents handle the time-consuming coding, so you see a first version much sooner.',p2h:'Human review',p2:'Every line is read, tested and fixed before delivery. Quality is my responsibility.',p3h:'Security & confidentiality',p3:'Your sensitive data never goes into AI tools. Server-side access control, installable on your own server.',p4h:'Staged delivery',p4:'You see and approve results at each stage; payment is staged too.',
+ k3:'03 · Services',svcH:'Almost any software your business needs',svcP:'Each service links to a related project I’ve done — tap it to see the demo.',
+ k4:'04 · Process',procH:'From first call to final release',procP:'AI helps at every step, but decisions and quality control stay with me.',k5:'05 · FAQ',faqH:'Questions clients usually ask',
+ k6:'06 · Contact',cH:'Tell me about your project',cP:'Consultation and a first estimate are free. Describe what you need — I usually reply the same day.',cCall:'Call directly',cSms:'SMS',cSmsB:'Send a text message',cLoc:'Based in',cLocB:'Yazd · on-site or remote',trust:'Written contract, NDA on request · install on your own server · source code handover and post-delivery support',
+ fName:'Full name',fPhone:'Phone number',fCo:'Company or brand (optional)',fSvc:'Project type',fBudget:'Approximate budget',fTime:'Desired timeline',fDesc:'Project description',fDescPh:'e.g. I need a panel for dealers to place orders, with monthly sales reports…',fSend:'Prepare my request',fHint:'Your request text is prepared to send by SMS or copy.',foutH:'Your request is ready',foutP:'Send it by SMS, or copy it and message 0904 546 8274.',fSms:'Open SMS app',fCopy:'Copy text',fErr:'Please enter your name, phone number and a project description.',
+ footP:'Websites, enterprise systems and custom software — fast, precise and supported.',copy:'© 2026 Alireza Sakhavi. All rights reserved.',copy2:'Made in Yazd'};
+const UI={demo:['دموی تعاملی','Interactive demo'],real:['اجراشده','Delivered'],sim:['نمونه شبیه‌سازی‌شده','Simulated sample'],open:['باز کردن دمو','Open demo'],rel:['دمو:','Demo:'],
+ mfoot:['این دمو با داده‌های ساختگی و به‌صورت ساده‌شده اجرا می‌شود.','This demo runs with fictional data in a simplified form.'],
+ budget:[['زیر ۱۰ میلیون','Under 10M Toman'],['۱۰ تا ۳۰ میلیون','10–30M Toman'],['۳۰ تا ۷۰ میلیون','30–70M Toman'],['بیش از ۷۰ میلیون','Over 70M Toman'],['هنوز نمی‌دانم','Not sure yet']],
+ time:[['هرچه زودتر','ASAP'],['تا یک ماه','Within a month'],['۱ تا ۳ ماه','1–3 months'],['عجله‌ای ندارم','Flexible']],other:['سایر','Other'],
+ smsHead:['درخواست پروژه از سایت','Project request from website'],copied:['متن کپی شد','Copied'],copyFail:['کپی نشد؛ متن را دستی انتخاب کنید','Copy failed — select the text manually']};
+
+let LANG='fa';
+try{const s=localStorage.getItem('lang');if(s==='en'||s==='fa')LANG=s}catch(e){}
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const U=k=>P(UI[k]);
+function toast(m){const e=$('#toast');e.textContent=m;e.classList.add('show');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('show'),2600)}
+
+function applyStatic(){
+  $$('[data-i18n]').forEach(el=>{if(el.dataset.fa==null)el.dataset.fa=el.innerHTML;const k=el.dataset.i18n;el.innerHTML=LANG==='fa'?el.dataset.fa:(EN[k]??el.dataset.fa)});
+  $$('[data-ph]').forEach(el=>{if(el.dataset.phfa==null)el.dataset.phfa=el.placeholder;el.placeholder=LANG==='fa'?el.dataset.phfa:EN[el.dataset.ph]});
+  $$('.arr').forEach(a=>a.textContent=LANG==='fa'?'←':'→');
+  document.documentElement.lang=LANG;document.documentElement.dir=LANG==='fa'?'rtl':'ltr';
+  document.title=LANG==='fa'?'علیرضا سخاوی | طراحی سایت و نرم‌افزار اختصاصی':'Alireza Sakhavi | Custom websites & software';
+  $$('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.lang===LANG));
+  $('#mClose').setAttribute('aria-label',t('بستن','Close'));$('#burger').setAttribute('aria-label',t('منو','Menu'));
+}
+
+/* ===== work grid ===== */
+let filter='all';
+function renderGrid(){
+  $('#grid').innerHTML=PROJECTS.map(p=>`<article class="card rv in ${filter!=='all'&&p.k!==filter?'hide':''}" id="p-${p.id}">
+    <div class="pv" style="--pv-bg:${p.bg};--pv-orb:${p.orb}" data-open="${p.id}" role="button" tabindex="0" aria-label="${U('open')}: ${P(p.title)}"><span class="orb"></span><div class="frame"><div class="fbar mono">${p.url}</div><div class="stage dmw" inert aria-hidden="true"></div></div><div class="hint"><span>${U('open')} ↗</span></div></div>
+    <div class="cb"><div class="tags"><span class="tag">${P(p.cat)}</span><span class="tag ${p.k==='sim'?'sim':'live'}">${p.status?P(p.status):U(p.k)}</span></div><h3>${P(p.title)}</h3><p>${P(p.desc)}</p><div class="stack">${p.stack.map(s=>`<span>${s}</span>`).join('')}</div>
+    <div class="act"><button class="btn ${p.k==='sim'?'btn-line':'btn-dark'}" data-open="${p.id}">${U('demo')} ↗</button>${p.role?`<span class="role">${P(p.role)}</span>`:''}</div></div></article>`).join('')+
+    `<article class="card cta rv in"><span class="tag" style="align-self:flex-start;position:relative">${t('جای پروژه شما','Your project here')}</span><h3>${t('کارت بعدی می‌تواند مال شما باشد','The next card could be yours')}</h3><p>${t('ایده‌تان را بگویید؛ نمونه اولیه را زودتر از آنچه فکر می‌کنید می‌بینید.','Share your idea — you’ll see a prototype sooner than you think.')}</p><a href="#contact" class="btn btn-acc">${t('شروع گفتگو','Start a conversation')} <span class="arr">${LANG==='fa'?'←':'→'}</span></a></article>`;
+  PROJECTS.forEach(p=>{const st=document.querySelector(`#p-${p.id} .stage`);try{p.fn(st,true);st.querySelectorAll('[id]').forEach(e=>e.removeAttribute('id'))}catch(e){console.error(p.id,e)}});
+  fitPreviews();
+  const c={all:PROJECTS.length,real:PROJECTS.filter(p=>p.k==='real').length,sim:PROJECTS.filter(p=>p.k==='sim').length};
+  $$('#filters [data-c]').forEach(s=>s.textContent=N(c[s.dataset.c]));
+}
+function fitPreviews(){const SW=innerWidth<720?480:760;$$('.pv .stage').forEach(s=>{const w=s.parentElement.clientWidth;s.style.width=SW+'px';if(w)s.style.transform=`scale(${w/SW})`})}
+
+/* ===== services, steps, faq, form ===== */
+function renderRest(){
+  $('#svc').innerHTML=SERVICES.map((s,i)=>{const p=PROJECTS.find(x=>x.id===s[3]);return `<div class="s rv in"><div class="top"><span class="ic mono" style="font-size:12px;font-weight:700">${s[0]}</span><span class="num">${LANG==='fa'?(i<9?'۰':'')+N(i+1):String(i+1).padStart(2,'0')}</span></div><h4>${P(s[1])}</h4><p>${P(s[2])}</p><button class="rel" data-open="${p.id}">${U('rel')} ${P(p.title)} ↗</button></div>`}).join('')+
+   `<div class="s wide rv in"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span><div style="flex:1"><h4>${t('پروژه شما در این فهرست نیست؟','Your project isn’t on this list?')}</h4><p>${t('تقریباً هر نرم‌افزاری قابل ساخت است. ایده‌تان را بگویید؛ اگر شدنی نباشد هم صادقانه می‌گویم.','Almost any software can be built. Tell me your idea — and if it isn’t feasible, I’ll say so honestly.')}</p></div><a href="#contact" class="btn btn-acc">${t('مطرح کنید','Tell me')}</a></div>`;
+  $('#steps').innerHTML=STEPS.map((s,i)=>`<div class="step"><span class="n">${LANG==='fa'?'۰'+N(i+1):'0'+(i+1)}</span><h4>${P(s[0])}</h4><p>${P(s[1])}</p><span class="ai">${P(s[2])}</span></div>`).join('');
+  $('#faqList').innerHTML=FAQ.map((f,i)=>`<details ${i===0?'open':''}><summary>${P(f[0])}</summary><p>${P(f[1])}</p></details>`).join('');
+  const keep=id=>$(id).selectedIndex;const a=keep('#fs'),b=keep('#fb'),c=keep('#ft');
+  $('#fs').innerHTML=SERVICES.map(s=>`<option>${P(s[1])}</option>`).join('')+`<option>${U('other')}</option>`;
+  $('#fb').innerHTML=UI.budget.map(x=>`<option>${P(x)}</option>`).join('');
+  $('#ft').innerHTML=UI.time.map(x=>`<option>${P(x)}</option>`).join('');
+  if(a>0)$('#fs').selectedIndex=a;if(b>0)$('#fb').selectedIndex=b;if(c>0)$('#ft').selectedIndex=c;
+}
+
+/* ===== modal ===== */
+let openId=null;
+function openDemo(id){const p=PROJECTS.find(x=>x.id===id);if(!p)return;openId=id;$('#mTitle').textContent=P(p.title);$('#mUrl').textContent=p.url;$('#mFoot').textContent=U('mfoot');const b=$('#mBody');b.innerHTML='';const r=document.createElement('div');r.className='dmw';b.appendChild(r);p.fn(r,false);const m=$('#modal');if(!m.open)m.showModal();m.focus();$('.mb').scrollTop=0;
+  try{history.replaceState(null,'','#demo-'+id)}catch(e){}}
+function closeDemo(){const m=$('#modal');m.close()}
+$('#modal').addEventListener('close',()=>{openId=null;$('#mBody').innerHTML='';try{history.replaceState(null,'','#work')}catch(e){}});
+$('#mClose').onclick=closeDemo;
+$('#modal').addEventListener('click',e=>{if(e.target.id==='modal')closeDemo()});
+document.addEventListener('click',e=>{const o=e.target.closest('[data-open]');if(o){e.preventDefault();openDemo(o.dataset.open)}});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('.pv[data-open]'))openDemo(e.target.dataset.open)});
+
+/* ===== agent animation ===== */
+let agT=[];
+function runAgent(){agT.forEach(clearTimeout);agT=[];const el=$('#agent');const L=LANG==='fa'?[t('درخواست کارفرما','Client request'),t('«پنل نمایندگی با ثبت سفارش، انبار و گزارش فروش»','“Dealer portal with orders, stock and sales reports”')]:['Client request','“Dealer portal with orders, stock and sales reports”'];
+  const lines=[[t('تحلیل نیازها و طراحی پایگاه داده','Analyse requirements, design database')],[t('ساخت API سفارش‌ها و سطح دسترسی','Build orders API & permissions')],[t('رابط کاربری فارسی و ریسپانسیو','Persian, responsive UI')],[t('نوشتن و اجرای تست‌ها','Write & run tests')],[t('بازبینی کد و امنیت توسط برنامه‌نویس','Developer code & security review')]];
+  el.innerHTML=`<div class="req"><small>${L[0]}</small>${L[1]}</div>${lines.map(l=>`<div class="ln"><span class="ic"></span><span>${l[0]}</span><span class="tm"></span></div>`).join('')}<div class="bar"><i></i></div><div class="fin">✓ ${t('نسخه نمایشی آماده بازبینی شماست','Demo build ready for your review')}</div>`;
+  const ln=el.querySelectorAll('.ln'),bar=el.querySelector('.bar i'),fin=el.querySelector('.fin');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce){ln.forEach(l=>{l.classList.add('show','done');l.querySelector('.ic').textContent='✓'});bar.style.width='100%';fin.classList.add('show');return}
+  ln.forEach((l,i)=>{agT.push(setTimeout(()=>{l.classList.add('show','run')},500+i*1300));agT.push(setTimeout(()=>{l.classList.remove('run');l.classList.add('done');l.querySelector('.ic').textContent='✓';l.querySelector('.tm').textContent=t('انجام شد','done');bar.style.width=((i+1)/ln.length*100)+'%'},500+i*1300+1100))});
+  agT.push(setTimeout(()=>fin.classList.add('show'),500+ln.length*1300+300));
+  agT.push(setTimeout(runAgent,500+ln.length*1300+5000));
+}
+
+/* ===== lang ===== */
+function setLang(l){LANG=l;try{localStorage.setItem('lang',l)}catch(e){}applyStatic();renderGrid();renderRest();runAgent();if(openId)openDemo(openId)}
+$$('.lang button').forEach(b=>b.onclick=()=>{if(b.dataset.lang!==LANG)setLang(b.dataset.lang)});
+
+/* ===== filters ===== */
+$('#filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.f;$$('#filters button').forEach(x=>x.classList.toggle('on',x===b));$$('#grid .card').forEach(c=>{const p=PROJECTS.find(x=>'p-'+x.id===c.id);c.classList.toggle('hide',filter!=='all'&&p.k!==filter)});fitPreviews()});
+
+/* ===== form ===== */
+$('#cf').addEventListener('submit',e=>{e.preventDefault();const v=id=>$(id).value.trim();
+  if(!v('#fn')||toEn(v('#fp')).replace(/\D/g,'').length<10||!v('#fd')){$('#ferr').classList.add('show');return}$('#ferr').classList.remove('show');
+  const body=`${U('smsHead')}\n${t('نام','Name')}: ${v('#fn')}\n${t('تماس','Phone')}: ${v('#fp')}${v('#fc')?`\n${t('شرکت','Company')}: ${v('#fc')}`:''}\n${t('نوع','Type')}: ${$('#fs').value}\n${t('بودجه','Budget')}: ${$('#fb').value}\n${t('زمان','Timeline')}: ${$('#ft').value}\n${v('#fd')}`;
+  const o=$('#fout');o.hidden=false;$('#foutTxt').textContent=body;$('#fSms').href='sms:+989045468274?body='+encodeURIComponent(body);o.scrollIntoView({block:'nearest',behavior:'smooth'})});
+$('#fCopy').onclick=async()=>{try{await navigator.clipboard.writeText($('#foutTxt').textContent);toast(U('copied'))}catch(e){toast(U('copyFail'))}};
+
+/* ===== nav, progress, reveal ===== */
+$('#burger').onclick=()=>{const o=$('#links').classList.toggle('open');$('#burger').setAttribute('aria-expanded',o)};
+$('#links').addEventListener('click',e=>{if(e.target.tagName==='A')$('#links').classList.remove('open')});
+const secs=['home','work','about','services','process','faq','contact'];
+addEventListener('scroll',()=>{const h=document.documentElement;$('#progress').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';$('#top').classList.toggle('scrolled',h.scrollTop>10);
+  let cur='home';secs.forEach(s=>{const el=document.getElementById(s);if(el&&el.getBoundingClientRect().top<140)cur=s});$$('.links a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur))},{passive:true});
+const io=('IntersectionObserver' in window)?new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{threshold:.12}):null;
+let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(fitPreviews,100)});
+
+/* ===== init ===== */
+applyStatic();renderGrid();renderRest();runAgent();
+$$('.rv:not(.in)').forEach(el=>io?io.observe(el):el.classList.add('in'));
+const hm=location.hash.match(/^#demo-(\w+)/);if(hm)openDemo(hm[1]);
+
+</script>
+</body>
+</html>
